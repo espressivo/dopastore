@@ -1,34 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
+import { assetUrl, Icon, priceFormat, ProductImage } from './store-ui.jsx'
+import { cartKey, maxQuantity, readCart, ShoppingPage } from './shopping.jsx'
 import './styles.css'
 
-const baseUrl = new URL(import.meta.env.BASE_URL, document.baseURI)
-const assetUrl = (path) => new URL(path, baseUrl).href
-const priceFormat = new Intl.NumberFormat('ja-JP', {
-  style: 'currency', currency: 'JPY',
-})
 const favoritesKey = 'dopastore:favorites'
 const sortOptions = [
   ['recommended', 'おすすめ順'],
   ['price-asc', '価格が低い順'],
   ['price-desc', '価格が高い順'],
 ]
-
-function Icon({ name, size = 20 }) {
-  const paths = {
-    heart: 'M20.8 4.9a5.3 5.3 0 0 0-7.5 0L12 6.2l-1.3-1.3a5.3 5.3 0 0 0-7.5 7.5L12 21l8.8-8.6a5.3 5.3 0 0 0 0-7.5Z',
-    search: 'M20 20l-4.3-4.3M18 11a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z',
-    close: 'm6 6 12 12M18 6 6 18',
-  }
-
-  return (
-    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24"
-      fill="none" stroke="currentColor" strokeWidth="1.7"
-      strokeLinecap="round" strokeLinejoin="round">
-      <path d={paths[name]} />
-    </svg>
-  )
-}
 
 function Logo() {
   return <><span className="logo-mark" aria-hidden="true" />DOPASTORE<span className="logo-period" aria-hidden="true">.</span></>
@@ -43,27 +24,7 @@ function readFavorites() {
   }
 }
 
-function ProductImage({ image, lazy = false }) {
-  const { src, alt, tile } = image
-  return (
-    <div className="product-image">
-      <img
-        src={assetUrl(src)}
-        alt={alt}
-        loading={lazy ? 'lazy' : 'eager'}
-        className={tile ? 'product-image-tile' : undefined}
-        style={tile ? {
-          width: (tile.columns * 100) + '%',
-          height: (tile.rows * 100) + '%',
-          left: (-tile.column * 100) + '%',
-          top: (-tile.row * 100) + '%',
-        } : undefined}
-      />
-    </div>
-  )
-}
-
-function ProductCard({ product, saved, onToggle, onOpen, lazy }) {
+function ProductCard({ product, saved, onToggle, onOpen, onAdd, quantity, lazy }) {
   return (
     <article className="product-card">
       <ProductImage image={product.image} lazy={lazy} />
@@ -73,6 +34,10 @@ function ProductCard({ product, saved, onToggle, onOpen, lazy }) {
           <button type="button" className="product-link" onClick={onOpen}>{product.name}</button>
         </h3>
         <p className="price">{priceFormat.format(product.price)}</p>
+        <button type="button" className="card-add" onClick={onAdd} disabled={quantity >= maxQuantity}
+          aria-label={product.name + 'をカートに追加'}>
+          <Icon name="bag" size={17} />カートに追加
+        </button>
       </div>
       <button type="button" className="icon-button favorite-button" aria-pressed={saved}
         aria-label={product.name + "のお気に入り"} onClick={onToggle}>
@@ -82,7 +47,7 @@ function ProductCard({ product, saved, onToggle, onOpen, lazy }) {
   )
 }
 
-function ProductDialog({ product, category, saved, onToggle, onClose }) {
+function ProductDialog({ product, category, saved, onToggle, onClose, onAdd, quantity }) {
   const dialogRef = useRef(null)
 
   useEffect(() => {
@@ -104,6 +69,13 @@ function ProductDialog({ product, category, saved, onToggle, onClose }) {
             <h2 id="detail-title">{product.name}</h2>
             <p className="price">{priceFormat.format(product.price)}</p>
             <p>{product.description}</p>
+            <button type="button" className="action" onClick={onAdd} disabled={quantity >= maxQuantity}>
+              <Icon name="bag" />カートに追加
+            </button>
+            <div className="detail-cart" aria-live="polite" aria-atomic="true">
+              {quantity > 0 && <><span>カートに {quantity} 点</span><a href="#cart"
+                onClick={() => dialogRef.current.close()}>カートを見る</a></>}
+            </div>
             <button type="button" className="action dialog-save" aria-pressed={saved} onClick={onToggle}>
               <Icon name="heart" />
               {saved ? 'お気に入りに追加済み' : 'お気に入りに追加'}
@@ -113,6 +85,14 @@ function ProductDialog({ product, category, saved, onToggle, onClose }) {
       )}
     </dialog>
   )
+}
+
+function currentPage() {
+  const hash = window.location.hash
+  if (hash === '#cart') return 'cart'
+  if (hash === '#checkout') return 'checkout'
+  if (hash === '#complete') return 'complete'
+  return 'catalog'
 }
 
 function App() {
@@ -125,6 +105,46 @@ function App() {
   const [onlyFavorites, setOnlyFavorites] = useState(false)
   const [favorites, setFavorites] = useState(readFavorites)
   const [selected, setSelected] = useState(null)
+  const [cart, setCart] = useState(readCart)
+  const [page, setPage] = useState(currentPage)
+  const [receipt, setReceipt] = useState(null)
+  const [notice, setNotice] = useState(null)
+  const shoppingMain = useRef(null)
+  const previousPage = useRef(page)
+
+  useEffect(() => {
+    const syncPage = () => setPage(currentPage())
+    window.addEventListener('hashchange', syncPage)
+    return () => window.removeEventListener('hashchange', syncPage)
+  }, [])
+
+  const view = page === 'complete' && !receipt ? 'catalog' : page
+
+  useEffect(() => {
+    if (view !== 'catalog') {
+      shoppingMain.current?.querySelector('h1')?.focus()
+      window.scrollTo(0, 0)
+    } else if (previousPage.current !== 'catalog') {
+      const target = window.location.hash === '#top' ? document.getElementById('top') : document.getElementById('catalog')
+      target?.scrollIntoView()
+      if (target?.id === 'catalog') target.focus({ preventScroll: true })
+    }
+    previousPage.current = view
+  }, [view])
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(cartKey, JSON.stringify([...cart]))
+    } catch {
+      // The cart remains usable in memory when browser storage is unavailable.
+    }
+  }, [cart])
+
+  useEffect(() => {
+    if (!notice) return
+    const timer = window.setTimeout(() => setNotice(null), 4500)
+    return () => window.clearTimeout(timer)
+  }, [notice])
 
   useEffect(() => {
     const controller = new AbortController()
@@ -159,6 +179,10 @@ function App() {
   const categoryLabels = new Map(categories.map(({ id, label }) => [id, label]))
   const products = catalog?.products ?? []
   const featured = products.find(({ id }) => id === catalog?.featured?.productId)
+  const cartItems = products.filter(({ id }) => cart.has(id))
+    .map((product) => ({ product, quantity: cart.get(product.id) }))
+  const cartCount = cartItems.reduce((count, item) => count + item.quantity, 0)
+  const cartTotal = cartItems.reduce((total, { product, quantity }) => total + product.price * quantity, 0)
   const favoriteCount = products.filter(({ id }) => favorites.has(id)).length
   const terms = query.trim().normalize('NFKC').toLowerCase().split(/\s+/u).filter(Boolean)
   const visibleProducts = products.filter((product) => {
@@ -181,6 +205,30 @@ function App() {
     })
   }
 
+  function changeQuantity(id, amount) {
+    setCart((current) => {
+      const next = new Map(current)
+      const quantity = Math.min(maxQuantity, (current.get(id) ?? 0) + amount)
+      if (quantity > 0) next.set(id, quantity)
+      else next.delete(id)
+      return next
+    })
+  }
+
+  function addToCart(product, showNotice = true) {
+    changeQuantity(product.id, 1)
+    if (showNotice) setNotice({ name: product.name })
+  }
+
+  function completePurchase() {
+    if (!cartCount) return
+    setReceipt({ count: cartCount, total: cartTotal })
+    setCart(new Map())
+    setNotice(null)
+    window.history.replaceState(null, '', '#complete')
+    setPage('complete')
+  }
+
   function resetFilters(favoritesOnly = false) {
     setOnlyFavorites(favoritesOnly)
     setCategory('')
@@ -189,7 +237,14 @@ function App() {
 
   return (
     <>
-      <a href="#catalog" className="skip-link">商品一覧へ移動</a>
+      <a href={view === 'catalog' ? '#catalog' : '#shopping-title'} className="skip-link" onClick={(event) => {
+        if (view !== 'catalog') {
+          event.preventDefault()
+          const heading = document.getElementById('shopping-title')
+          heading?.focus()
+          heading?.scrollIntoView()
+        }
+      }}>本文へ移動</a>
       <header className="page-header" id="top">
         <div className="wrap header-inner">
           <a href="#top" className="logo" aria-label="DOPASTORE ページ先頭"><Logo /></a>
@@ -201,11 +256,17 @@ function App() {
               <span>お気に入り</span>
               <span className="favorite-count">{favoriteCount}</span>
             </a>
+            <a href="#cart" className="cart-nav" aria-current={view === 'cart' ? 'page' : undefined}
+              aria-label={'カート ' + cartCount + '点'} onClick={() => setNotice(null)}>
+              <Icon name="bag" size={19} />
+              <span className="cart-nav-label">カート</span>
+              <span className="cart-count">{cartCount}</span>
+            </a>
           </nav>
         </div>
       </header>
 
-      <main className="wrap">
+      {view === 'catalog' ? <main className="wrap">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
             <p className="hero-kicker"><span aria-hidden="true" />ウィンドウショッピング・ストア</p>
@@ -260,6 +321,7 @@ function App() {
                   {visibleProducts.map((product, index) => (
                     <ProductCard key={product.id} product={product} saved={favorites.has(product.id)}
                       onToggle={() => toggleFavorite(product.id)} onOpen={() => setSelected(product)}
+                      onAdd={() => addToCart(product)} quantity={cart.get(product.id) ?? 0}
                       lazy={index >= 3} />
                   ))}
                 </div>
@@ -284,7 +346,13 @@ function App() {
             </div>
           )}
         </section>
-      </main>
+      </main> : (
+        <main className="wrap shopping-main" ref={shoppingMain}>
+          <ShoppingPage page={view} items={cartItems} count={cartCount} total={cartTotal}
+            receipt={receipt} loading={!catalog && !error} error={error}
+            onChangeQuantity={changeQuantity} onPurchase={completePurchase} />
+        </main>
+      )}
 
       <footer className="page-footer">
         <div className="wrap footer-inner">
@@ -293,8 +361,17 @@ function App() {
         </div>
       </footer>
 
+      <div className="cart-notice" role="status" aria-atomic="true">
+        {notice && view === 'catalog' && <div className="cart-notice-content">
+          <Icon name="check" />
+          <p>{notice.name}をカートに追加しました。</p>
+          <a href="#cart" onClick={() => setNotice(null)}>カートを見る</a>
+        </div>}
+      </div>
+
       <ProductDialog product={selected} category={categoryLabels.get(selected?.categoryId)}
         saved={favorites.has(selected?.id)} onToggle={() => toggleFavorite(selected.id)}
+        onAdd={() => addToCart(selected, false)} quantity={cart.get(selected?.id) ?? 0}
         onClose={() => setSelected(null)} />
     </>
   )
