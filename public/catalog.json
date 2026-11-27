@@ -1,0 +1,135 @@
+{
+  "categories": [
+    {
+      "id": "tech",
+      "label": "テック"
+    },
+    {
+      "id": "interior",
+      "label": "インテリア"
+    },
+    {
+      "id": "fashion",
+      "label": "ファッション"
+    },
+    {
+      "id": "lifestyle",
+      "label": "ライフスタイル"
+    }
+  ],
+  "featured": {
+    "productId": "form-01",
+    "image": "images/featured-headphones.png",
+    "alt": "斜めから見たグラファイト色のヘッドホン"
+  },
+  "products": [
+    {
+      "id": "form-01",
+      "brand": "FORM AUDIO",
+      "name": "FORM 01 ワイヤレスヘッドホン",
+      "categoryId": "tech",
+      "price": 32800,
+      "description": "マットなグラファイトのボディに、ふっくらとしたイヤークッション。いつものプレイリストに没頭したくなる、ワイヤレスヘッドホン。",
+      "image": {
+        "src": "images/catalog-studio.png",
+        "alt": "グラファイト色のオーバーイヤーヘッドホン",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 3,
+          "rows": 2
+        }
+      }
+    },
+    {
+      "id": "dome-lamp",
+      "brand": "STUDIO MODO",
+      "name": "DOME テーブルランプ",
+      "categoryId": "interior",
+      "price": 14600,
+      "description": "つややかなチェリーレッドと、きのこのような丸いシェード。夕方の部屋にあたたかな光を落とす、小さなテーブルランプ。",
+      "image": {
+        "src": "images/catalog-studio.png",
+        "alt": "光沢のあるチェリーレッドのドーム型ランプ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 3,
+          "rows": 2
+        }
+      }
+    },
+    {
+      "id": "court-82",
+      "brand": "NORTH COURT",
+      "name": "COURT 82 スニーカー",
+      "categoryId": "fashion",
+      "price": 17200,
+      "description": "クリーム色のアッパーに深緑のスエードを合わせた一足。昔ながらのコートシューズを思わせる、すっきりしたローカット。",
+      "image": {
+        "src": "images/catalog-studio.png",
+        "alt": "クリーム色と深緑のローカットスニーカー",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 3,
+          "rows": 2
+        }
+      }
+    },
+    {
+      "id": "glaze-mug",
+      "brand": "CLAY ROOM",
+      "name": "GLAZE セラミックマグ",
+      "categoryId": "lifestyle",
+      "price": 3800,
+      "description": "コバルトブルーの釉薬が、光の当たり方で表情を変える。厚手のボディと丸いハンドルが手になじむ陶器のマグ。",
+      "image": {
+        "src": "images/catalog-studio.png",
+        "alt": "厚手のコバルトブルーの陶器マグ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 3,
+          "rows": 2
+        }
+      }
+    },
+    {
+      "id": "frame-mini",
+      "brand": "SILVER LAB",
+      "name": "FRAME MINI デジタルカメラ",
+      "categoryId": "tech",
+      "price": 48900,
+      "description": "シルバーのボディと黒いグリップが印象的なコンパクトカメラ。散歩で出会った風景を気軽に切り取れるサイズ。",
+      "image": {
+        "src": "images/catalog-studio.png",
+        "alt": "シルバーの小型デジタルカメラ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 3,
+          "rows": 2
+        }
+      }
+    },
+    {
+      "id": "field-bag",
+      "brand": "FIELD NOTES",
+      "name": "FIELD ナイロンショルダー",
+      "categoryId": "fashion",
+      "price": 9600,
+      "description": "落ち着いたオリーブ色のナイロンに、長さを調節できるストラップ。毎日の持ち物をまとめやすい、ほどよいサイズのショルダーバッグ。",
+      "image": {
+        "src": "images/catalog-studio.png",
+        "alt": "オリーブ色のナイロンショルダーバッグ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 3,
+          "rows": 2
+        }
+      }
+    }
+  ]
+}
