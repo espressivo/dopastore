@@ -1,6 +1,22 @@
 {
   "categories": [
     {
+      "id": "jewelry",
+      "label": "ジュエリー"
+    },
+    {
+      "id": "perfume",
+      "label": "香水"
+    },
+    {
+      "id": "tea",
+      "label": "紅茶"
+    },
+    {
+      "id": "chocolate",
+      "label": "チョコレート"
+    },
+    {
       "id": "tech",
       "label": "テック"
     },
@@ -23,6 +39,78 @@
     "alt": "斜めから見たグラファイト色のヘッドホン"
   },
   "products": [
+    {
+      "id": "jewelry-01-01",
+      "brand": "HALO WORKS",
+      "name": "ワイドバンドリング / 鏡面",
+      "categoryId": "jewelry",
+      "price": 6800,
+      "description": "シルバーのワイドバンドリングを、鏡面の意匠で仕立てました。幅のある銀色の地金が手元に一筋の光をつくります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのワイドバンドリングのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-01-01",
+      "brand": "SILLAGE STUDIO",
+      "name": "レモンピール / シダー",
+      "categoryId": "perfume",
+      "price": 5600,
+      "description": "すりおろしたレモンの皮がはじける、澄んだシトラスから、時間が経つにつれてシダーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "レモン色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-01-01",
+      "brand": "LEAF & HOUR",
+      "name": "アッサム・モーニング / ディコム",
+      "categoryId": "tea",
+      "price": 1280,
+      "description": "モルトを思わせる厚みがあり、ミルクを注いでも香りが残ります。ディコムのブレンドを銅色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "銅色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-01-01",
+      "brand": "CACAO FOLD",
+      "name": "ダークタブレット / 70%",
+      "categoryId": "chocolate",
+      "price": 920,
+      "description": "70%のタブレット。焙煎したカカオの苦みがすっと立ちます。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
     {
       "id": "form-01",
       "brand": "FORM AUDIO",
@@ -128,6 +216,7134 @@
           "row": 1,
           "columns": 3,
           "rows": 2
+        }
+      }
+    },
+    {
+      "id": "jewelry-02-01",
+      "brand": "ATELIER ORIEL",
+      "name": "シグネットリング / オーバル",
+      "categoryId": "jewelry",
+      "price": 15800,
+      "description": "イエローゴールドのシグネットリングを、オーバルの意匠で仕立てました。つややかな印台が、人さし指のアクセントになります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのシグネットリングのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-02-01",
+      "brand": "SILLAGE STUDIO",
+      "name": "アプリコット・ヴェール / オスマンサス",
+      "categoryId": "perfume",
+      "price": 5900,
+      "description": "杏の果肉を思わせるまろやかな甘さから、時間が経つにつれてオスマンサスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い杏色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-02-01",
+      "brand": "LEAF & HOUR",
+      "name": "セイロン・ハイランド / ディンブラ",
+      "categoryId": "tea",
+      "price": 1370,
+      "description": "澄んだ琥珀色に、山の空気を思わせるすっきりした渋み。ディンブラのブレンドを紺色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紺色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-02-01",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクタブレット / 42%",
+      "categoryId": "chocolate",
+      "price": 1000,
+      "description": "42%のタブレット。ミルクの丸い甘さにカカオがふんわり香ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-03-01",
+      "brand": "LUNE FORME",
+      "name": "スリムリング / プレーン",
+      "categoryId": "jewelry",
+      "price": 9200,
+      "description": "ローズゴールドのスリムリングを、プレーンの意匠で仕立てました。細身のピンクゴールドは、重ねづけでも色が埋もれません。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのスリムリングのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-03-01",
+      "brand": "SILLAGE STUDIO",
+      "name": "ピオニー・グラス / ダマスクローズ",
+      "categoryId": "perfume",
+      "price": 6200,
+      "description": "芍薬と朝露を思わせるみずみずしい花の香りから、時間が経つにつれてダマスクローズの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "ピンク色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-03-01",
+      "brand": "LEAF & HOUR",
+      "name": "ダージリン・ガーデン / 春摘み",
+      "categoryId": "tea",
+      "price": 1460,
+      "description": "高地の茶葉らしい軽やかさを、まずはストレートで。春摘みのブレンドをセージ色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "セージ色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-03-01",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトタブレット / バニラ",
+      "categoryId": "chocolate",
+      "price": 1080,
+      "description": "バニラのタブレット。カカオバターがなめらかにほどけ、乳の香りが残ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-04-01",
+      "brand": "PLAIN ARC",
+      "name": "ソリテールリング / ラウンド",
+      "categoryId": "jewelry",
+      "price": 32800,
+      "description": "プラチナのソリテールリングを、ラウンドの意匠で仕立てました。細いつめが石を持ち上げ、横からも光を取り込みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのソリテールリングのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-04-01",
+      "brand": "SILLAGE STUDIO",
+      "name": "オリーブ・シャドウ / セージ",
+      "categoryId": "perfume",
+      "price": 6500,
+      "description": "葉を揉んだような青さと、乾いたハーブの香りから、時間が経つにつれてセージの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黄緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-04-01",
+      "brand": "LEAF & HOUR",
+      "name": "ブレックファスト・ブレンド / イングリッシュ",
+      "categoryId": "tea",
+      "price": 1550,
+      "description": "トーストと合わせたくなる、輪郭のはっきりした朝の紅茶。イングリッシュのブレンドを白い缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "白い缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-04-01",
+      "brand": "BERRY CACAO",
+      "name": "ルビータブレット / プレーン",
+      "categoryId": "chocolate",
+      "price": 1160,
+      "description": "プレーンのタブレット。赤い果実を思わせるほのかな酸味が広がります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-05-01",
+      "brand": "HALO WORKS",
+      "name": "ベゼルネックレス / 白水晶",
+      "categoryId": "jewelry",
+      "price": 7800,
+      "description": "シルバーのベゼルネックレスを、白水晶の意匠で仕立てました。丸い覆輪が一粒の石を囲み、胸元で控えめにきらめきます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのベゼルネックレスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-05-01",
+      "brand": "VERDE NOIR",
+      "name": "モス・トレイル / ベチバー",
+      "categoryId": "perfume",
+      "price": 7000,
+      "description": "雨上がりの樹皮と苔を思わせる湿り気のあるウッディから、時間が経つにつれてベチバーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "深緑色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-05-01",
+      "brand": "CITRUS KETTLE",
+      "name": "レモン・ブラック / 蜂蜜",
+      "categoryId": "tea",
+      "price": 1280,
+      "description": "レモンの皮のほろ苦さが、茶葉のコクを引き締めます。蜂蜜のブレンドを黄色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "黄色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-05-01",
+      "brand": "CACAO FOLD",
+      "name": "ダークボンボン / エスプレッソ",
+      "categoryId": "chocolate",
+      "price": 1480,
+      "description": "エスプレッソのボンボン。焙煎したカカオの苦みがすっと立ちます。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-06-01",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクネックレス / ロングオーバル",
+      "categoryId": "jewelry",
+      "price": 14300,
+      "description": "イエローゴールドのリンクネックレスを、ロングオーバルの意匠で仕立てました。一コマごとに反射が動く、軽やかなリンクチェーンです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクネックレスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-06-01",
+      "brand": "VERDE NOIR",
+      "name": "サンドストーン / サンダルウッド",
+      "categoryId": "perfume",
+      "price": 7300,
+      "description": "乾いた木と日なたの石を思わせる穏やかな香りから、時間が経つにつれてサンダルウッドの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "砂色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-06-01",
+      "brand": "CITRUS KETTLE",
+      "name": "アールグレイ / クラシック",
+      "categoryId": "tea",
+      "price": 1370,
+      "description": "ベルガモットの爽やかさが、カップからふわりと立ち上がります。クラシックのブレンドを深緑の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "深緑の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-06-01",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクボンボン / 焦がしキャラメル",
+      "categoryId": "chocolate",
+      "price": 1560,
+      "description": "焦がしキャラメルのボンボン。ミルクの丸い甘さにカカオがふんわり香ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-07-01",
+      "brand": "LUNE FORME",
+      "name": "ドロップネックレス / ミニ",
+      "categoryId": "jewelry",
+      "price": 10800,
+      "description": "ローズゴールドのドロップネックレスを、ミニの意匠で仕立てました。丸みのある雫のモチーフを、細いピンクゴールドのチェーンに通しました。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのドロップネックレスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-07-01",
+      "brand": "VERDE NOIR",
+      "name": "ダーク・ウッド / ベンゾイン",
+      "categoryId": "perfume",
+      "price": 7600,
+      "description": "乾いたカカオ殻と深煎りの木を思わせるビターな立ち上がりから、時間が経つにつれてベンゾインの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "濃茶色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-07-01",
+      "brand": "CITRUS KETTLE",
+      "name": "金木犀と紅茶 / ディンブラ",
+      "categoryId": "tea",
+      "price": 1460,
+      "description": "秋の庭で出会うような甘い金木犀の香りを紅茶葉に重ねました。ディンブラのブレンドを橙色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "橙色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-07-01",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトボンボン / レモンカード",
+      "categoryId": "chocolate",
+      "price": 1640,
+      "description": "レモンカードのボンボン。カカオバターがなめらかにほどけ、乳の香りが残ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-08-01",
+      "brand": "PLAIN ARC",
+      "name": "一粒ネックレス / 白水晶",
+      "categoryId": "jewelry",
+      "price": 27800,
+      "description": "プラチナの一粒ネックレスを、白水晶の意匠で仕立てました。白い地金と透明感のある石が、襟元にひと粒の光を添えます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナの一粒ネックレスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-08-01",
+      "brand": "VERDE NOIR",
+      "name": "タイドプール / シーソルト",
+      "categoryId": "perfume",
+      "price": 7900,
+      "description": "潮風とユーカリを思わせる冷たい立ち上がりから、時間が経つにつれてシーソルトの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "青緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-08-01",
+      "brand": "CITRUS KETTLE",
+      "name": "白桃と紅茶 / ディンブラ",
+      "categoryId": "tea",
+      "price": 1550,
+      "description": "熟した白桃を切ったときの甘い香り。冷やすと果実味が引き立ちます。ディンブラのブレンドを桃色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "桃色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-08-01",
+      "brand": "BERRY CACAO",
+      "name": "ルビーボンボン / カシス",
+      "categoryId": "chocolate",
+      "price": 1720,
+      "description": "カシスのボンボン。赤い果実を思わせるほのかな酸味が広がります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-09-01",
+      "brand": "HALO WORKS",
+      "name": "ボールスタッドピアス / 鏡面",
+      "categoryId": "jewelry",
+      "price": 5500,
+      "description": "シルバーのボールスタッドピアスを、鏡面の意匠で仕立てました。耳たぶに沿う丸いフォルムが、小さく光を受け止めます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのボールスタッドピアスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-09-01",
+      "brand": "EAU CALME",
+      "name": "ミルク・リネン / アイリス",
+      "categoryId": "perfume",
+      "price": 8400,
+      "description": "洗いたての白い布のような、柔らかなムスクから、時間が経つにつれてアイリスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "白色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-09-01",
+      "brand": "PETAL LEAF",
+      "name": "ラベンダー・ブラック / メープル",
+      "categoryId": "tea",
+      "price": 980,
+      "description": "柔らかなラベンダーの香りが、冷めていくカップにも残ります。メープルのブレンドを紫色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紫色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-09-01",
+      "brand": "CACAO FOLD",
+      "name": "ダークトリュフ / ブラックコーヒー",
+      "categoryId": "chocolate",
+      "price": 1360,
+      "description": "ブラックコーヒーのトリュフ。焙煎したカカオの苦みがすっと立ちます。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-10-01",
+      "brand": "ATELIER ORIEL",
+      "name": "フープピアス / 細丸線",
+      "categoryId": "jewelry",
+      "price": 11800,
+      "description": "イエローゴールドのフープピアスを、細丸線の意匠で仕立てました。小ぶりのフープで、耳元に温かい金色の輪を描きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのフープピアスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-10-01",
+      "brand": "EAU CALME",
+      "name": "ライラック・アワー / バイオレット",
+      "categoryId": "perfume",
+      "price": 8700,
+      "description": "ライラックとラベンダーの粉をまとったような花の香りから、時間が経つにつれてバイオレットの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "薄紫色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-10-01",
+      "brand": "PETAL LEAF",
+      "name": "ローズペタル / ダマスク",
+      "categoryId": "tea",
+      "price": 1070,
+      "description": "バラの花びらを思わせるふくよかな香りを、紅茶葉で支えました。ダマスクのブレンドをピンクの袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ピンクの袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-10-01",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクトリュフ / ミルクキャラメル",
+      "categoryId": "chocolate",
+      "price": 1440,
+      "description": "ミルクキャラメルのトリュフ。ミルクの丸い甘さにカカオがふんわり香ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-11-01",
+      "brand": "LUNE FORME",
+      "name": "雫ピアス / ショート",
+      "categoryId": "jewelry",
+      "price": 10300,
+      "description": "ローズゴールドの雫ピアスを、ショートの意匠で仕立てました。温かみのある雫が、顔を動かすたびに小さく揺れます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドの雫ピアスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-11-01",
+      "brand": "EAU CALME",
+      "name": "シルバー・ミスト / ペトリコール",
+      "categoryId": "perfume",
+      "price": 9000,
+      "description": "ひんやりした空気を思わせる、透明感のあるミネラル調から、時間が経つにつれてペトリコールの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "透明な灰色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-11-01",
+      "brand": "PETAL LEAF",
+      "name": "ブルーフラワー / セイロン",
+      "categoryId": "tea",
+      "price": 1160,
+      "description": "青い矢車菊の花びらを散らした、すっきりしたブレンド。セイロンのブレンドを青い袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "青い袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-11-01",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトトリュフ / バニラ",
+      "categoryId": "chocolate",
+      "price": 1520,
+      "description": "バニラのトリュフ。カカオバターがなめらかにほどけ、乳の香りが残ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-12-01",
+      "brand": "PLAIN ARC",
+      "name": "チェーンピアス / 白水晶",
+      "categoryId": "jewelry",
+      "price": 22800,
+      "description": "プラチナのチェーンピアスを、白水晶の意匠で仕立てました。細いチェーンの先に小さな石が揺れて、横顔に光が差します。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのチェーンピアスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-12-01",
+      "brand": "EAU CALME",
+      "name": "ブルー・コットン / 蓮",
+      "categoryId": "perfume",
+      "price": 9300,
+      "description": "青い花と水の気配が重なる、軽やかなアクアティックから、時間が経つにつれて蓮の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い青色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-12-01",
+      "brand": "PETAL LEAF",
+      "name": "ジャスミン・ブラック / 和紅茶",
+      "categoryId": "tea",
+      "price": 1250,
+      "description": "ジャスミンの白い花の香りに、紅茶らしい厚みが重なります。和紅茶のブレンドを淡緑の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "淡緑の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-12-01",
+      "brand": "BERRY CACAO",
+      "name": "ルビートリュフ / 苺ミルク",
+      "categoryId": "chocolate",
+      "price": 1600,
+      "description": "苺ミルクのトリュフ。赤い果実を思わせるほのかな酸味が広がります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-13-01",
+      "brand": "HALO WORKS",
+      "name": "オープンバングル / 平打ち",
+      "categoryId": "jewelry",
+      "price": 8900,
+      "description": "シルバーのオープンバングルを、平打ちの意匠で仕立てました。すっきり開いた銀色のカフが、手首をゆるやかに囲みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのオープンバングルのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-13-01",
+      "brand": "ATELIER VESPER",
+      "name": "カッパー・リーフ / クローブ",
+      "categoryId": "perfume",
+      "price": 9800,
+      "description": "乾いた落ち葉と温かなスパイスを思わせる香りから、時間が経つにつれてクローブの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "銅色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-13-01",
+      "brand": "KETTLE ROOM",
+      "name": "スパイス・チャイ / マサラ",
+      "categoryId": "tea",
+      "price": 980,
+      "description": "スパイスが鼻に抜ける深い味わい。ミルクで煮出すと角が取れます。マサラのブレンドを茶色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "茶色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-13-01",
+      "brand": "CACAO FOLD",
+      "name": "ダークバーク / クランベリー＆ピスタチオ",
+      "categoryId": "chocolate",
+      "price": 1120,
+      "description": "クランベリー＆ピスタチオのバーク。焙煎したカカオの苦みがすっと立ちます。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-14-01",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクブレスレット / ペーパークリップ",
+      "categoryId": "jewelry",
+      "price": 13800,
+      "description": "イエローゴールドのリンクブレスレットを、ペーパークリップの意匠で仕立てました。長円のリンクを連ねた、袖口から見せたくなるブレスレットです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-14-01",
+      "brand": "ATELIER VESPER",
+      "name": "ハニー・グレーズ / ベンゾイン",
+      "categoryId": "perfume",
+      "price": 10100,
+      "description": "巣蜜を割った瞬間の甘さを閉じ込めた香りから、時間が経つにつれてベンゾインの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "琥珀色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-14-01",
+      "brand": "KETTLE ROOM",
+      "name": "バニラ・カップ / アッサム",
+      "categoryId": "tea",
+      "price": 1070,
+      "description": "バニラの丸い甘い香りをまとった、ミルク向きの紅茶。アッサムのブレンドをクリーム色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "クリーム色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-14-01",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクバーク / ピスタチオ＆いちご",
+      "categoryId": "chocolate",
+      "price": 1200,
+      "description": "ピスタチオ＆いちごのバーク。ミルクの丸い甘さにカカオがふんわり香ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-15-01",
+      "brand": "LUNE FORME",
+      "name": "チェーンブレスレット / 小豆",
+      "categoryId": "jewelry",
+      "price": 9800,
+      "description": "ローズゴールドのチェーンブレスレットを、小豆の意匠で仕立てました。ピンクゴールドの細かなコマが手首に沿ってしなやかに動きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのチェーンブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-15-01",
+      "brand": "ATELIER VESPER",
+      "name": "プラム・ベルベット / パチョリ",
+      "categoryId": "perfume",
+      "price": 10400,
+      "description": "熟したプラムと赤い花が折り重なる、深みのあるフルーティーから、時間が経つにつれてパチョリの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "プラム色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-15-01",
+      "brand": "KETTLE ROOM",
+      "name": "赤い果実の紅茶 / カシス",
+      "categoryId": "tea",
+      "price": 1160,
+      "description": "赤い果実を煮詰めたような酸味と甘い香りが広がります。カシスのブレンドをワイン色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ワイン色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-15-01",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトバーク / ベリー＆ピスタチオ",
+      "categoryId": "chocolate",
+      "price": 1280,
+      "description": "ベリー＆ピスタチオのバーク。カカオバターがなめらかにほどけ、乳の香りが残ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-16-01",
+      "brand": "PLAIN ARC",
+      "name": "テニスブレスレット / 白水晶",
+      "categoryId": "jewelry",
+      "price": 39500,
+      "description": "プラチナのテニスブレスレットを、白水晶の意匠で仕立てました。ひと粒ずつ留めた石が、手首の周りで途切れず光ります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのテニスブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-16-01",
+      "brand": "ATELIER VESPER",
+      "name": "ブラック・アトリエ / ウード",
+      "categoryId": "perfume",
+      "price": 10700,
+      "description": "焦がした木と樹脂がつくる、静かなスモーキー調から、時間が経つにつれてウードの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黒色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-16-01",
+      "brand": "KETTLE ROOM",
+      "name": "スモークド・ブラック / クラシック",
+      "categoryId": "tea",
+      "price": 1250,
+      "description": "焚き火を思わせる香りと茶葉の甘い余韻。濃いめにいれて少しずつ。クラシックのブレンドを灰色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "灰色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-16-01",
+      "brand": "BERRY CACAO",
+      "name": "ルビーバーク / ピスタチオ＆クランベリー",
+      "categoryId": "chocolate",
+      "price": 1360,
+      "description": "ピスタチオ＆クランベリーのバーク。赤い果実を思わせるほのかな酸味が広がります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-01-02",
+      "brand": "HALO WORKS",
+      "name": "ワイドバンドリング / ヘアライン",
+      "categoryId": "jewelry",
+      "price": 7200,
+      "description": "シルバーのワイドバンドリングを、ヘアラインの意匠で仕立てました。幅のある銀色の地金が手元に一筋の光をつくります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのワイドバンドリングのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-01-02",
+      "brand": "SILLAGE STUDIO",
+      "name": "レモンピール / ネロリ",
+      "categoryId": "perfume",
+      "price": 5800,
+      "description": "すりおろしたレモンの皮がはじける、澄んだシトラスから、時間が経つにつれてネロリの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "レモン色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-01-02",
+      "brand": "LEAF & HOUR",
+      "name": "アッサム・モーニング / ハルマリ",
+      "categoryId": "tea",
+      "price": 1360,
+      "description": "モルトを思わせる厚みがあり、ミルクを注いでも香りが残ります。ハルマリのブレンドを銅色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "銅色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-01-02",
+      "brand": "CACAO FOLD",
+      "name": "ダークタブレット / 72%",
+      "categoryId": "chocolate",
+      "price": 970,
+      "description": "72%のタブレット。焙煎したカカオの苦みがすっと立ちます。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-02-02",
+      "brand": "ATELIER ORIEL",
+      "name": "シグネットリング / 角丸スクエア",
+      "categoryId": "jewelry",
+      "price": 16200,
+      "description": "イエローゴールドのシグネットリングを、角丸スクエアの意匠で仕立てました。つややかな印台が、人さし指のアクセントになります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのシグネットリングのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-02-02",
+      "brand": "SILLAGE STUDIO",
+      "name": "アプリコット・ヴェール / バニラ",
+      "categoryId": "perfume",
+      "price": 6100,
+      "description": "杏の果肉を思わせるまろやかな甘さから、時間が経つにつれてバニラの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い杏色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-02-02",
+      "brand": "LEAF & HOUR",
+      "name": "セイロン・ハイランド / ウバ",
+      "categoryId": "tea",
+      "price": 1450,
+      "description": "澄んだ琥珀色に、山の空気を思わせるすっきりした渋み。ウバのブレンドを紺色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紺色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-02-02",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクタブレット / 45%",
+      "categoryId": "chocolate",
+      "price": 1050,
+      "description": "45%のタブレット。ミルクの丸い甘さにカカオがふんわり香ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-03-02",
+      "brand": "LUNE FORME",
+      "name": "スリムリング / ミル打ち",
+      "categoryId": "jewelry",
+      "price": 9600,
+      "description": "ローズゴールドのスリムリングを、ミル打ちの意匠で仕立てました。細身のピンクゴールドは、重ねづけでも色が埋もれません。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのスリムリングのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-03-02",
+      "brand": "SILLAGE STUDIO",
+      "name": "ピオニー・グラス / フリージア",
+      "categoryId": "perfume",
+      "price": 6400,
+      "description": "芍薬と朝露を思わせるみずみずしい花の香りから、時間が経つにつれてフリージアの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "ピンク色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-03-02",
+      "brand": "LEAF & HOUR",
+      "name": "ダージリン・ガーデン / 夏摘み",
+      "categoryId": "tea",
+      "price": 1540,
+      "description": "高地の茶葉らしい軽やかさを、まずはストレートで。夏摘みのブレンドをセージ色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "セージ色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-03-02",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトタブレット / ココナッツ",
+      "categoryId": "chocolate",
+      "price": 1130,
+      "description": "ココナッツのタブレット。カカオバターがなめらかにほどけ、乳の香りが残ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-04-02",
+      "brand": "PLAIN ARC",
+      "name": "ソリテールリング / オーバル",
+      "categoryId": "jewelry",
+      "price": 33900,
+      "description": "プラチナのソリテールリングを、オーバルの意匠で仕立てました。細いつめが石を持ち上げ、横からも光を取り込みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのソリテールリングのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-04-02",
+      "brand": "SILLAGE STUDIO",
+      "name": "オリーブ・シャドウ / ローズマリー",
+      "categoryId": "perfume",
+      "price": 6700,
+      "description": "葉を揉んだような青さと、乾いたハーブの香りから、時間が経つにつれてローズマリーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黄緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-04-02",
+      "brand": "LEAF & HOUR",
+      "name": "ブレックファスト・ブレンド / アイリッシュ",
+      "categoryId": "tea",
+      "price": 1630,
+      "description": "トーストと合わせたくなる、輪郭のはっきりした朝の紅茶。アイリッシュのブレンドを白い缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "白い缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-04-02",
+      "brand": "BERRY CACAO",
+      "name": "ルビータブレット / ラズベリー",
+      "categoryId": "chocolate",
+      "price": 1210,
+      "description": "ラズベリーのタブレット。赤い果実を思わせるほのかな酸味が広がります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-05-02",
+      "brand": "HALO WORKS",
+      "name": "ベゼルネックレス / ブルートパーズ",
+      "categoryId": "jewelry",
+      "price": 8200,
+      "description": "シルバーのベゼルネックレスを、ブルートパーズの意匠で仕立てました。丸い覆輪が一粒の石を囲み、胸元で控えめにきらめきます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのベゼルネックレスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-05-02",
+      "brand": "VERDE NOIR",
+      "name": "モス・トレイル / ジュニパー",
+      "categoryId": "perfume",
+      "price": 7200,
+      "description": "雨上がりの樹皮と苔を思わせる湿り気のあるウッディから、時間が経つにつれてジュニパーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "深緑色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-05-02",
+      "brand": "CITRUS KETTLE",
+      "name": "レモン・ブラック / ジンジャー",
+      "categoryId": "tea",
+      "price": 1360,
+      "description": "レモンの皮のほろ苦さが、茶葉のコクを引き締めます。ジンジャーのブレンドを黄色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "黄色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-05-02",
+      "brand": "CACAO FOLD",
+      "name": "ダークボンボン / 柚子",
+      "categoryId": "chocolate",
+      "price": 1530,
+      "description": "柚子のボンボン。焙煎したカカオの苦みがすっと立ちます。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-06-02",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクネックレス / ダブルリンク",
+      "categoryId": "jewelry",
+      "price": 14700,
+      "description": "イエローゴールドのリンクネックレスを、ダブルリンクの意匠で仕立てました。一コマごとに反射が動く、軽やかなリンクチェーンです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクネックレスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-06-02",
+      "brand": "VERDE NOIR",
+      "name": "サンドストーン / アンブレット",
+      "categoryId": "perfume",
+      "price": 7500,
+      "description": "乾いた木と日なたの石を思わせる穏やかな香りから、時間が経つにつれてアンブレットの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "砂色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-06-02",
+      "brand": "CITRUS KETTLE",
+      "name": "アールグレイ / ダブルベルガモット",
+      "categoryId": "tea",
+      "price": 1450,
+      "description": "ベルガモットの爽やかさが、カップからふわりと立ち上がります。ダブルベルガモットのブレンドを深緑の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "深緑の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-06-02",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクボンボン / ヘーゼルプラリネ",
+      "categoryId": "chocolate",
+      "price": 1610,
+      "description": "ヘーゼルプラリネのボンボン。ミルクの丸い甘さにカカオがふんわり香ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-07-02",
+      "brand": "LUNE FORME",
+      "name": "ドロップネックレス / ロング",
+      "categoryId": "jewelry",
+      "price": 11200,
+      "description": "ローズゴールドのドロップネックレスを、ロングの意匠で仕立てました。丸みのある雫のモチーフを、細いピンクゴールドのチェーンに通しました。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのドロップネックレスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-07-02",
+      "brand": "VERDE NOIR",
+      "name": "ダーク・ウッド / ラブダナム",
+      "categoryId": "perfume",
+      "price": 7800,
+      "description": "乾いたカカオ殻と深煎りの木を思わせるビターな立ち上がりから、時間が経つにつれてラブダナムの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "濃茶色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-07-02",
+      "brand": "CITRUS KETTLE",
+      "name": "金木犀と紅茶 / ダージリン",
+      "categoryId": "tea",
+      "price": 1540,
+      "description": "秋の庭で出会うような甘い金木犀の香りを紅茶葉に重ねました。ダージリンのブレンドを橙色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "橙色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-07-02",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトボンボン / バニラ",
+      "categoryId": "chocolate",
+      "price": 1690,
+      "description": "バニラのボンボン。カカオバターがなめらかにほどけ、乳の香りが残ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-08-02",
+      "brand": "PLAIN ARC",
+      "name": "一粒ネックレス / ホワイトサファイア",
+      "categoryId": "jewelry",
+      "price": 28900,
+      "description": "プラチナの一粒ネックレスを、ホワイトサファイアの意匠で仕立てました。白い地金と透明感のある石が、襟元にひと粒の光を添えます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナの一粒ネックレスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-08-02",
+      "brand": "VERDE NOIR",
+      "name": "タイドプール / セージ",
+      "categoryId": "perfume",
+      "price": 8100,
+      "description": "潮風とユーカリを思わせる冷たい立ち上がりから、時間が経つにつれてセージの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "青緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-08-02",
+      "brand": "CITRUS KETTLE",
+      "name": "白桃と紅茶 / 和紅茶",
+      "categoryId": "tea",
+      "price": 1630,
+      "description": "熟した白桃を切ったときの甘い香り。冷やすと果実味が引き立ちます。和紅茶のブレンドを桃色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "桃色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-08-02",
+      "brand": "BERRY CACAO",
+      "name": "ルビーボンボン / サワーチェリー",
+      "categoryId": "chocolate",
+      "price": 1770,
+      "description": "サワーチェリーのボンボン。赤い果実を思わせるほのかな酸味が広がります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-09-02",
+      "brand": "HALO WORKS",
+      "name": "ボールスタッドピアス / サテン",
+      "categoryId": "jewelry",
+      "price": 5900,
+      "description": "シルバーのボールスタッドピアスを、サテンの意匠で仕立てました。耳たぶに沿う丸いフォルムが、小さく光を受け止めます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのボールスタッドピアスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-09-02",
+      "brand": "EAU CALME",
+      "name": "ミルク・リネン / 米ぬか",
+      "categoryId": "perfume",
+      "price": 8600,
+      "description": "洗いたての白い布のような、柔らかなムスクから、時間が経つにつれて米ぬかの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "白色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-09-02",
+      "brand": "PETAL LEAF",
+      "name": "ラベンダー・ブラック / バニラ",
+      "categoryId": "tea",
+      "price": 1060,
+      "description": "柔らかなラベンダーの香りが、冷めていくカップにも残ります。バニラのブレンドを紫色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紫色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-09-02",
+      "brand": "CACAO FOLD",
+      "name": "ダークトリュフ / カカオニブ",
+      "categoryId": "chocolate",
+      "price": 1410,
+      "description": "カカオニブのトリュフ。焙煎したカカオの苦みがすっと立ちます。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-10-02",
+      "brand": "ATELIER ORIEL",
+      "name": "フープピアス / 甲丸",
+      "categoryId": "jewelry",
+      "price": 12200,
+      "description": "イエローゴールドのフープピアスを、甲丸の意匠で仕立てました。小ぶりのフープで、耳元に温かい金色の輪を描きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのフープピアスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-10-02",
+      "brand": "EAU CALME",
+      "name": "ライラック・アワー / クマリン",
+      "categoryId": "perfume",
+      "price": 8900,
+      "description": "ライラックとラベンダーの粉をまとったような花の香りから、時間が経つにつれてクマリンの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "薄紫色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-10-02",
+      "brand": "PETAL LEAF",
+      "name": "ローズペタル / センティフォリア",
+      "categoryId": "tea",
+      "price": 1150,
+      "description": "バラの花びらを思わせるふくよかな香りを、紅茶葉で支えました。センティフォリアのブレンドをピンクの袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ピンクの袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-10-02",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクトリュフ / 麦芽",
+      "categoryId": "chocolate",
+      "price": 1490,
+      "description": "麦芽のトリュフ。ミルクの丸い甘さにカカオがふんわり香ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-11-02",
+      "brand": "LUNE FORME",
+      "name": "雫ピアス / ロング",
+      "categoryId": "jewelry",
+      "price": 10700,
+      "description": "ローズゴールドの雫ピアスを、ロングの意匠で仕立てました。温かみのある雫が、顔を動かすたびに小さく揺れます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドの雫ピアスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-11-02",
+      "brand": "EAU CALME",
+      "name": "シルバー・ミスト / ホワイトムスク",
+      "categoryId": "perfume",
+      "price": 9200,
+      "description": "ひんやりした空気を思わせる、透明感のあるミネラル調から、時間が経つにつれてホワイトムスクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "透明な灰色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-11-02",
+      "brand": "PETAL LEAF",
+      "name": "ブルーフラワー / ダージリン",
+      "categoryId": "tea",
+      "price": 1240,
+      "description": "青い矢車菊の花びらを散らした、すっきりしたブレンド。ダージリンのブレンドを青い袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "青い袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-11-02",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトトリュフ / ココナッツ",
+      "categoryId": "chocolate",
+      "price": 1570,
+      "description": "ココナッツのトリュフ。カカオバターがなめらかにほどけ、乳の香りが残ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-12-02",
+      "brand": "PLAIN ARC",
+      "name": "チェーンピアス / ホワイトサファイア",
+      "categoryId": "jewelry",
+      "price": 23900,
+      "description": "プラチナのチェーンピアスを、ホワイトサファイアの意匠で仕立てました。細いチェーンの先に小さな石が揺れて、横顔に光が差します。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのチェーンピアスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-12-02",
+      "brand": "EAU CALME",
+      "name": "ブルー・コットン / スミレ",
+      "categoryId": "perfume",
+      "price": 9500,
+      "description": "青い花と水の気配が重なる、軽やかなアクアティックから、時間が経つにつれてスミレの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い青色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-12-02",
+      "brand": "PETAL LEAF",
+      "name": "ジャスミン・ブラック / セイロン",
+      "categoryId": "tea",
+      "price": 1330,
+      "description": "ジャスミンの白い花の香りに、紅茶らしい厚みが重なります。セイロンのブレンドを淡緑の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "淡緑の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-12-02",
+      "brand": "BERRY CACAO",
+      "name": "ルビートリュフ / カシス",
+      "categoryId": "chocolate",
+      "price": 1650,
+      "description": "カシスのトリュフ。赤い果実を思わせるほのかな酸味が広がります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-13-02",
+      "brand": "HALO WORKS",
+      "name": "オープンバングル / 甲丸",
+      "categoryId": "jewelry",
+      "price": 9300,
+      "description": "シルバーのオープンバングルを、甲丸の意匠で仕立てました。すっきり開いた銀色のカフが、手首をゆるやかに囲みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのオープンバングルのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-13-02",
+      "brand": "ATELIER VESPER",
+      "name": "カッパー・リーフ / シナモン",
+      "categoryId": "perfume",
+      "price": 10000,
+      "description": "乾いた落ち葉と温かなスパイスを思わせる香りから、時間が経つにつれてシナモンの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "銅色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-13-02",
+      "brand": "KETTLE ROOM",
+      "name": "スパイス・チャイ / ジンジャー",
+      "categoryId": "tea",
+      "price": 1060,
+      "description": "スパイスが鼻に抜ける深い味わい。ミルクで煮出すと角が取れます。ジンジャーのブレンドを茶色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "茶色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-13-02",
+      "brand": "CACAO FOLD",
+      "name": "ダークバーク / カカオニブ＆アーモンド",
+      "categoryId": "chocolate",
+      "price": 1170,
+      "description": "カカオニブ＆アーモンドのバーク。焙煎したカカオの苦みがすっと立ちます。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-14-02",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクブレスレット / ロロ",
+      "categoryId": "jewelry",
+      "price": 14200,
+      "description": "イエローゴールドのリンクブレスレットを、ロロの意匠で仕立てました。長円のリンクを連ねた、袖口から見せたくなるブレスレットです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-14-02",
+      "brand": "ATELIER VESPER",
+      "name": "ハニー・グレーズ / トンカ",
+      "categoryId": "perfume",
+      "price": 10300,
+      "description": "巣蜜を割った瞬間の甘さを閉じ込めた香りから、時間が経つにつれてトンカの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "琥珀色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-14-02",
+      "brand": "KETTLE ROOM",
+      "name": "バニラ・カップ / セイロン",
+      "categoryId": "tea",
+      "price": 1150,
+      "description": "バニラの丸い甘い香りをまとった、ミルク向きの紅茶。セイロンのブレンドをクリーム色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "クリーム色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-14-02",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクバーク / アーモンド＆レーズン",
+      "categoryId": "chocolate",
+      "price": 1250,
+      "description": "アーモンド＆レーズンのバーク。ミルクの丸い甘さにカカオがふんわり香ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-15-02",
+      "brand": "LUNE FORME",
+      "name": "チェーンブレスレット / 喜平",
+      "categoryId": "jewelry",
+      "price": 10200,
+      "description": "ローズゴールドのチェーンブレスレットを、喜平の意匠で仕立てました。ピンクゴールドの細かなコマが手首に沿ってしなやかに動きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのチェーンブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-15-02",
+      "brand": "ATELIER VESPER",
+      "name": "プラム・ベルベット / ダマスクローズ",
+      "categoryId": "perfume",
+      "price": 10600,
+      "description": "熟したプラムと赤い花が折り重なる、深みのあるフルーティーから、時間が経つにつれてダマスクローズの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "プラム色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-15-02",
+      "brand": "KETTLE ROOM",
+      "name": "赤い果実の紅茶 / ラズベリー",
+      "categoryId": "tea",
+      "price": 1240,
+      "description": "赤い果実を煮詰めたような酸味と甘い香りが広がります。ラズベリーのブレンドをワイン色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ワイン色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-15-02",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトバーク / クランベリー＆アーモンド",
+      "categoryId": "chocolate",
+      "price": 1330,
+      "description": "クランベリー＆アーモンドのバーク。カカオバターがなめらかにほどけ、乳の香りが残ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-16-02",
+      "brand": "PLAIN ARC",
+      "name": "テニスブレスレット / ホワイトサファイア",
+      "categoryId": "jewelry",
+      "price": 40600,
+      "description": "プラチナのテニスブレスレットを、ホワイトサファイアの意匠で仕立てました。ひと粒ずつ留めた石が、手首の周りで途切れず光ります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのテニスブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-16-02",
+      "brand": "ATELIER VESPER",
+      "name": "ブラック・アトリエ / フランキンセンス",
+      "categoryId": "perfume",
+      "price": 10900,
+      "description": "焦がした木と樹脂がつくる、静かなスモーキー調から、時間が経つにつれてフランキンセンスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黒色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-16-02",
+      "brand": "KETTLE ROOM",
+      "name": "スモークド・ブラック / 松煙",
+      "categoryId": "tea",
+      "price": 1330,
+      "description": "焚き火を思わせる香りと茶葉の甘い余韻。濃いめにいれて少しずつ。松煙のブレンドを灰色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "灰色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-16-02",
+      "brand": "BERRY CACAO",
+      "name": "ルビーバーク / アーモンド＆苺",
+      "categoryId": "chocolate",
+      "price": 1410,
+      "description": "アーモンド＆苺のバーク。赤い果実を思わせるほのかな酸味が広がります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-01-03",
+      "brand": "HALO WORKS",
+      "name": "ワイドバンドリング / 細槌目",
+      "categoryId": "jewelry",
+      "price": 7600,
+      "description": "シルバーのワイドバンドリングを、細槌目の意匠で仕立てました。幅のある銀色の地金が手元に一筋の光をつくります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのワイドバンドリングのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-01-03",
+      "brand": "SILLAGE STUDIO",
+      "name": "レモンピール / ジンジャー",
+      "categoryId": "perfume",
+      "price": 6000,
+      "description": "すりおろしたレモンの皮がはじける、澄んだシトラスから、時間が経つにつれてジンジャーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "レモン色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-01-03",
+      "brand": "LEAF & HOUR",
+      "name": "アッサム・モーニング / マンガラム",
+      "categoryId": "tea",
+      "price": 1440,
+      "description": "モルトを思わせる厚みがあり、ミルクを注いでも香りが残ります。マンガラムのブレンドを銅色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "銅色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-01-03",
+      "brand": "CACAO FOLD",
+      "name": "ダークタブレット / 75%",
+      "categoryId": "chocolate",
+      "price": 1020,
+      "description": "75%のタブレット。焙煎したカカオの苦みがすっと立ちます。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-02-03",
+      "brand": "ATELIER ORIEL",
+      "name": "シグネットリング / クッション",
+      "categoryId": "jewelry",
+      "price": 16600,
+      "description": "イエローゴールドのシグネットリングを、クッションの意匠で仕立てました。つややかな印台が、人さし指のアクセントになります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのシグネットリングのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-02-03",
+      "brand": "SILLAGE STUDIO",
+      "name": "アプリコット・ヴェール / サンダルウッド",
+      "categoryId": "perfume",
+      "price": 6300,
+      "description": "杏の果肉を思わせるまろやかな甘さから、時間が経つにつれてサンダルウッドの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い杏色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-02-03",
+      "brand": "LEAF & HOUR",
+      "name": "セイロン・ハイランド / ヌワラエリヤ",
+      "categoryId": "tea",
+      "price": 1530,
+      "description": "澄んだ琥珀色に、山の空気を思わせるすっきりした渋み。ヌワラエリヤのブレンドを紺色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紺色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-02-03",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクタブレット / 48%",
+      "categoryId": "chocolate",
+      "price": 1100,
+      "description": "48%のタブレット。ミルクの丸い甘さにカカオがふんわり香ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-03-03",
+      "brand": "LUNE FORME",
+      "name": "スリムリング / 浅いV字",
+      "categoryId": "jewelry",
+      "price": 10000,
+      "description": "ローズゴールドのスリムリングを、浅いV字の意匠で仕立てました。細身のピンクゴールドは、重ねづけでも色が埋もれません。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのスリムリングのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-03-03",
+      "brand": "SILLAGE STUDIO",
+      "name": "ピオニー・グラス / スズラン",
+      "categoryId": "perfume",
+      "price": 6600,
+      "description": "芍薬と朝露を思わせるみずみずしい花の香りから、時間が経つにつれてスズランの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "ピンク色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-03-03",
+      "brand": "LEAF & HOUR",
+      "name": "ダージリン・ガーデン / 秋摘み",
+      "categoryId": "tea",
+      "price": 1620,
+      "description": "高地の茶葉らしい軽やかさを、まずはストレートで。秋摘みのブレンドをセージ色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "セージ色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-03-03",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトタブレット / 焦がしバター",
+      "categoryId": "chocolate",
+      "price": 1180,
+      "description": "焦がしバターのタブレット。カカオバターがなめらかにほどけ、乳の香りが残ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-04-03",
+      "brand": "PLAIN ARC",
+      "name": "ソリテールリング / ペアシェイプ",
+      "categoryId": "jewelry",
+      "price": 35000,
+      "description": "プラチナのソリテールリングを、ペアシェイプの意匠で仕立てました。細いつめが石を持ち上げ、横からも光を取り込みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのソリテールリングのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-04-03",
+      "brand": "SILLAGE STUDIO",
+      "name": "オリーブ・シャドウ / タイム",
+      "categoryId": "perfume",
+      "price": 6900,
+      "description": "葉を揉んだような青さと、乾いたハーブの香りから、時間が経つにつれてタイムの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黄緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-04-03",
+      "brand": "LEAF & HOUR",
+      "name": "ブレックファスト・ブレンド / スコティッシュ",
+      "categoryId": "tea",
+      "price": 1710,
+      "description": "トーストと合わせたくなる、輪郭のはっきりした朝の紅茶。スコティッシュのブレンドを白い缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "白い缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-04-03",
+      "brand": "BERRY CACAO",
+      "name": "ルビータブレット / いちご",
+      "categoryId": "chocolate",
+      "price": 1260,
+      "description": "いちごのタブレット。赤い果実を思わせるほのかな酸味が広がります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-05-03",
+      "brand": "HALO WORKS",
+      "name": "ベゼルネックレス / アメシスト",
+      "categoryId": "jewelry",
+      "price": 8600,
+      "description": "シルバーのベゼルネックレスを、アメシストの意匠で仕立てました。丸い覆輪が一粒の石を囲み、胸元で控えめにきらめきます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのベゼルネックレスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-05-03",
+      "brand": "VERDE NOIR",
+      "name": "モス・トレイル / サイプレス",
+      "categoryId": "perfume",
+      "price": 7400,
+      "description": "雨上がりの樹皮と苔を思わせる湿り気のあるウッディから、時間が経つにつれてサイプレスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "深緑色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-05-03",
+      "brand": "CITRUS KETTLE",
+      "name": "レモン・ブラック / バーベナ",
+      "categoryId": "tea",
+      "price": 1440,
+      "description": "レモンの皮のほろ苦さが、茶葉のコクを引き締めます。バーベナのブレンドを黄色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "黄色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-05-03",
+      "brand": "CACAO FOLD",
+      "name": "ダークボンボン / 燻製キャラメル",
+      "categoryId": "chocolate",
+      "price": 1580,
+      "description": "燻製キャラメルのボンボン。焙煎したカカオの苦みがすっと立ちます。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-06-03",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクネックレス / フィガロ",
+      "categoryId": "jewelry",
+      "price": 15100,
+      "description": "イエローゴールドのリンクネックレスを、フィガロの意匠で仕立てました。一コマごとに反射が動く、軽やかなリンクチェーンです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクネックレスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-06-03",
+      "brand": "VERDE NOIR",
+      "name": "サンドストーン / 白茶",
+      "categoryId": "perfume",
+      "price": 7700,
+      "description": "乾いた木と日なたの石を思わせる穏やかな香りから、時間が経つにつれて白茶の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "砂色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-06-03",
+      "brand": "CITRUS KETTLE",
+      "name": "アールグレイ / セイロン",
+      "categoryId": "tea",
+      "price": 1530,
+      "description": "ベルガモットの爽やかさが、カップからふわりと立ち上がります。セイロンのブレンドを深緑の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "深緑の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-06-03",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクボンボン / ピスタチオ",
+      "categoryId": "chocolate",
+      "price": 1660,
+      "description": "ピスタチオのボンボン。ミルクの丸い甘さにカカオがふんわり香ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-07-03",
+      "brand": "LUNE FORME",
+      "name": "ドロップネックレス / 中空",
+      "categoryId": "jewelry",
+      "price": 11600,
+      "description": "ローズゴールドのドロップネックレスを、中空の意匠で仕立てました。丸みのある雫のモチーフを、細いピンクゴールドのチェーンに通しました。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのドロップネックレスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-07-03",
+      "brand": "VERDE NOIR",
+      "name": "ダーク・ウッド / カルダモン",
+      "categoryId": "perfume",
+      "price": 8000,
+      "description": "乾いたカカオ殻と深煎りの木を思わせるビターな立ち上がりから、時間が経つにつれてカルダモンの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "濃茶色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-07-03",
+      "brand": "CITRUS KETTLE",
+      "name": "金木犀と紅茶 / アッサム",
+      "categoryId": "tea",
+      "price": 1620,
+      "description": "秋の庭で出会うような甘い金木犀の香りを紅茶葉に重ねました。アッサムのブレンドを橙色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "橙色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-07-03",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトボンボン / ライチ",
+      "categoryId": "chocolate",
+      "price": 1740,
+      "description": "ライチのボンボン。カカオバターがなめらかにほどけ、乳の香りが残ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-08-03",
+      "brand": "PLAIN ARC",
+      "name": "一粒ネックレス / モアサナイト",
+      "categoryId": "jewelry",
+      "price": 30000,
+      "description": "プラチナの一粒ネックレスを、モアサナイトの意匠で仕立てました。白い地金と透明感のある石が、襟元にひと粒の光を添えます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナの一粒ネックレスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-08-03",
+      "brand": "VERDE NOIR",
+      "name": "タイドプール / シダー",
+      "categoryId": "perfume",
+      "price": 8300,
+      "description": "潮風とユーカリを思わせる冷たい立ち上がりから、時間が経つにつれてシダーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "青緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-08-03",
+      "brand": "CITRUS KETTLE",
+      "name": "白桃と紅茶 / ダージリン",
+      "categoryId": "tea",
+      "price": 1710,
+      "description": "熟した白桃を切ったときの甘い香り。冷やすと果実味が引き立ちます。ダージリンのブレンドを桃色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "桃色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-08-03",
+      "brand": "BERRY CACAO",
+      "name": "ルビーボンボン / ラズベリー",
+      "categoryId": "chocolate",
+      "price": 1820,
+      "description": "ラズベリーのボンボン。赤い果実を思わせるほのかな酸味が広がります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-09-03",
+      "brand": "HALO WORKS",
+      "name": "ボールスタッドピアス / 槌目",
+      "categoryId": "jewelry",
+      "price": 6300,
+      "description": "シルバーのボールスタッドピアスを、槌目の意匠で仕立てました。耳たぶに沿う丸いフォルムが、小さく光を受け止めます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのボールスタッドピアスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-09-03",
+      "brand": "EAU CALME",
+      "name": "ミルク・リネン / 白檀",
+      "categoryId": "perfume",
+      "price": 8800,
+      "description": "洗いたての白い布のような、柔らかなムスクから、時間が経つにつれて白檀の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "白色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-09-03",
+      "brand": "PETAL LEAF",
+      "name": "ラベンダー・ブラック / ベルガモット",
+      "categoryId": "tea",
+      "price": 1140,
+      "description": "柔らかなラベンダーの香りが、冷めていくカップにも残ります。ベルガモットのブレンドを紫色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紫色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-09-03",
+      "brand": "CACAO FOLD",
+      "name": "ダークトリュフ / シナモン",
+      "categoryId": "chocolate",
+      "price": 1460,
+      "description": "シナモンのトリュフ。焙煎したカカオの苦みがすっと立ちます。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-10-03",
+      "brand": "ATELIER ORIEL",
+      "name": "フープピアス / 角線",
+      "categoryId": "jewelry",
+      "price": 12600,
+      "description": "イエローゴールドのフープピアスを、角線の意匠で仕立てました。小ぶりのフープで、耳元に温かい金色の輪を描きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのフープピアスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-10-03",
+      "brand": "EAU CALME",
+      "name": "ライラック・アワー / ヘリオトロープ",
+      "categoryId": "perfume",
+      "price": 9100,
+      "description": "ライラックとラベンダーの粉をまとったような花の香りから、時間が経つにつれてヘリオトロープの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "薄紫色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-10-03",
+      "brand": "PETAL LEAF",
+      "name": "ローズペタル / ベリー",
+      "categoryId": "tea",
+      "price": 1230,
+      "description": "バラの花びらを思わせるふくよかな香りを、紅茶葉で支えました。ベリーのブレンドをピンクの袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ピンクの袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-10-03",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクトリュフ / ヘーゼルナッツ",
+      "categoryId": "chocolate",
+      "price": 1540,
+      "description": "ヘーゼルナッツのトリュフ。ミルクの丸い甘さにカカオがふんわり香ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-11-03",
+      "brand": "LUNE FORME",
+      "name": "雫ピアス / 鏡面",
+      "categoryId": "jewelry",
+      "price": 11100,
+      "description": "ローズゴールドの雫ピアスを、鏡面の意匠で仕立てました。温かみのある雫が、顔を動かすたびに小さく揺れます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドの雫ピアスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-11-03",
+      "brand": "EAU CALME",
+      "name": "シルバー・ミスト / 白樺",
+      "categoryId": "perfume",
+      "price": 9400,
+      "description": "ひんやりした空気を思わせる、透明感のあるミネラル調から、時間が経つにつれて白樺の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "透明な灰色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-11-03",
+      "brand": "PETAL LEAF",
+      "name": "ブルーフラワー / アッサム",
+      "categoryId": "tea",
+      "price": 1320,
+      "description": "青い矢車菊の花びらを散らした、すっきりしたブレンド。アッサムのブレンドを青い袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "青い袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-11-03",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトトリュフ / 柚子",
+      "categoryId": "chocolate",
+      "price": 1620,
+      "description": "柚子のトリュフ。カカオバターがなめらかにほどけ、乳の香りが残ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-12-03",
+      "brand": "PLAIN ARC",
+      "name": "チェーンピアス / モアサナイト",
+      "categoryId": "jewelry",
+      "price": 25000,
+      "description": "プラチナのチェーンピアスを、モアサナイトの意匠で仕立てました。細いチェーンの先に小さな石が揺れて、横顔に光が差します。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのチェーンピアスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-12-03",
+      "brand": "EAU CALME",
+      "name": "ブルー・コットン / フリージア",
+      "categoryId": "perfume",
+      "price": 9700,
+      "description": "青い花と水の気配が重なる、軽やかなアクアティックから、時間が経つにつれてフリージアの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い青色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-12-03",
+      "brand": "PETAL LEAF",
+      "name": "ジャスミン・ブラック / ダージリン",
+      "categoryId": "tea",
+      "price": 1410,
+      "description": "ジャスミンの白い花の香りに、紅茶らしい厚みが重なります。ダージリンのブレンドを淡緑の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "淡緑の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-12-03",
+      "brand": "BERRY CACAO",
+      "name": "ルビートリュフ / 木いちご",
+      "categoryId": "chocolate",
+      "price": 1700,
+      "description": "木いちごのトリュフ。赤い果実を思わせるほのかな酸味が広がります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-13-03",
+      "brand": "HALO WORKS",
+      "name": "オープンバングル / ヘアライン",
+      "categoryId": "jewelry",
+      "price": 9700,
+      "description": "シルバーのオープンバングルを、ヘアラインの意匠で仕立てました。すっきり開いた銀色のカフが、手首をゆるやかに囲みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのオープンバングルのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-13-03",
+      "brand": "ATELIER VESPER",
+      "name": "カッパー・リーフ / ナツメグ",
+      "categoryId": "perfume",
+      "price": 10200,
+      "description": "乾いた落ち葉と温かなスパイスを思わせる香りから、時間が経つにつれてナツメグの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "銅色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-13-03",
+      "brand": "KETTLE ROOM",
+      "name": "スパイス・チャイ / カルダモン",
+      "categoryId": "tea",
+      "price": 1140,
+      "description": "スパイスが鼻に抜ける深い味わい。ミルクで煮出すと角が取れます。カルダモンのブレンドを茶色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "茶色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-13-03",
+      "brand": "CACAO FOLD",
+      "name": "ダークバーク / いちじく＆胡桃",
+      "categoryId": "chocolate",
+      "price": 1220,
+      "description": "いちじく＆胡桃のバーク。焙煎したカカオの苦みがすっと立ちます。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-14-03",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクブレスレット / フィガロ",
+      "categoryId": "jewelry",
+      "price": 14600,
+      "description": "イエローゴールドのリンクブレスレットを、フィガロの意匠で仕立てました。長円のリンクを連ねた、袖口から見せたくなるブレスレットです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-14-03",
+      "brand": "ATELIER VESPER",
+      "name": "ハニー・グレーズ / ムスク",
+      "categoryId": "perfume",
+      "price": 10500,
+      "description": "巣蜜を割った瞬間の甘さを閉じ込めた香りから、時間が経つにつれてムスクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "琥珀色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-14-03",
+      "brand": "KETTLE ROOM",
+      "name": "バニラ・カップ / 黒糖",
+      "categoryId": "tea",
+      "price": 1230,
+      "description": "バニラの丸い甘い香りをまとった、ミルク向きの紅茶。黒糖のブレンドをクリーム色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "クリーム色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-14-03",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクバーク / ペカン＆りんご",
+      "categoryId": "chocolate",
+      "price": 1300,
+      "description": "ペカン＆りんごのバーク。ミルクの丸い甘さにカカオがふんわり香ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-15-03",
+      "brand": "LUNE FORME",
+      "name": "チェーンブレスレット / ロロ",
+      "categoryId": "jewelry",
+      "price": 10600,
+      "description": "ローズゴールドのチェーンブレスレットを、ロロの意匠で仕立てました。ピンクゴールドの細かなコマが手首に沿ってしなやかに動きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのチェーンブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-15-03",
+      "brand": "ATELIER VESPER",
+      "name": "プラム・ベルベット / 黒茶",
+      "categoryId": "perfume",
+      "price": 10800,
+      "description": "熟したプラムと赤い花が折り重なる、深みのあるフルーティーから、時間が経つにつれて黒茶の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "プラム色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-15-03",
+      "brand": "KETTLE ROOM",
+      "name": "赤い果実の紅茶 / サワーチェリー",
+      "categoryId": "tea",
+      "price": 1320,
+      "description": "赤い果実を煮詰めたような酸味と甘い香りが広がります。サワーチェリーのブレンドをワイン色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ワイン色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-15-03",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトバーク / 柚子＆胡麻",
+      "categoryId": "chocolate",
+      "price": 1380,
+      "description": "柚子＆胡麻のバーク。カカオバターがなめらかにほどけ、乳の香りが残ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-16-03",
+      "brand": "PLAIN ARC",
+      "name": "テニスブレスレット / モアサナイト",
+      "categoryId": "jewelry",
+      "price": 41700,
+      "description": "プラチナのテニスブレスレットを、モアサナイトの意匠で仕立てました。ひと粒ずつ留めた石が、手首の周りで途切れず光ります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのテニスブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-16-03",
+      "brand": "ATELIER VESPER",
+      "name": "ブラック・アトリエ / ミルラ",
+      "categoryId": "perfume",
+      "price": 11100,
+      "description": "焦がした木と樹脂がつくる、静かなスモーキー調から、時間が経つにつれてミルラの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黒色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-16-03",
+      "brand": "KETTLE ROOM",
+      "name": "スモークド・ブラック / 軽燻",
+      "categoryId": "tea",
+      "price": 1410,
+      "description": "焚き火を思わせる香りと茶葉の甘い余韻。濃いめにいれて少しずつ。軽燻のブレンドを灰色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "灰色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-16-03",
+      "brand": "BERRY CACAO",
+      "name": "ルビーバーク / 胡桃＆ラズベリー",
+      "categoryId": "chocolate",
+      "price": 1460,
+      "description": "胡桃＆ラズベリーのバーク。赤い果実を思わせるほのかな酸味が広がります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-01-04",
+      "brand": "HALO WORKS",
+      "name": "ワイドバンドリング / 平打ち",
+      "categoryId": "jewelry",
+      "price": 8000,
+      "description": "シルバーのワイドバンドリングを、平打ちの意匠で仕立てました。幅のある銀色の地金が手元に一筋の光をつくります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのワイドバンドリングのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-01-04",
+      "brand": "SILLAGE STUDIO",
+      "name": "レモンピール / 白茶",
+      "categoryId": "perfume",
+      "price": 6200,
+      "description": "すりおろしたレモンの皮がはじける、澄んだシトラスから、時間が経つにつれて白茶の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "レモン色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-01-04",
+      "brand": "LEAF & HOUR",
+      "name": "アッサム・モーニング / ボルサポリ",
+      "categoryId": "tea",
+      "price": 1520,
+      "description": "モルトを思わせる厚みがあり、ミルクを注いでも香りが残ります。ボルサポリのブレンドを銅色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "銅色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-01-04",
+      "brand": "CACAO FOLD",
+      "name": "ダークタブレット / 80%",
+      "categoryId": "chocolate",
+      "price": 1070,
+      "description": "80%のタブレット。焙煎したカカオの苦みがすっと立ちます。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-02-04",
+      "brand": "ATELIER ORIEL",
+      "name": "シグネットリング / オクタゴン",
+      "categoryId": "jewelry",
+      "price": 17000,
+      "description": "イエローゴールドのシグネットリングを、オクタゴンの意匠で仕立てました。つややかな印台が、人さし指のアクセントになります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのシグネットリングのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-02-04",
+      "brand": "SILLAGE STUDIO",
+      "name": "アプリコット・ヴェール / ハニー",
+      "categoryId": "perfume",
+      "price": 6500,
+      "description": "杏の果肉を思わせるまろやかな甘さから、時間が経つにつれてハニーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い杏色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-02-04",
+      "brand": "LEAF & HOUR",
+      "name": "セイロン・ハイランド / キャンディ",
+      "categoryId": "tea",
+      "price": 1610,
+      "description": "澄んだ琥珀色に、山の空気を思わせるすっきりした渋み。キャンディのブレンドを紺色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紺色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-02-04",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクタブレット / 50%",
+      "categoryId": "chocolate",
+      "price": 1150,
+      "description": "50%のタブレット。ミルクの丸い甘さにカカオがふんわり香ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-03-04",
+      "brand": "LUNE FORME",
+      "name": "スリムリング / ツイスト",
+      "categoryId": "jewelry",
+      "price": 10400,
+      "description": "ローズゴールドのスリムリングを、ツイストの意匠で仕立てました。細身のピンクゴールドは、重ねづけでも色が埋もれません。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのスリムリングのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-03-04",
+      "brand": "SILLAGE STUDIO",
+      "name": "ピオニー・グラス / ローズウッド",
+      "categoryId": "perfume",
+      "price": 6800,
+      "description": "芍薬と朝露を思わせるみずみずしい花の香りから、時間が経つにつれてローズウッドの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "ピンク色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-03-04",
+      "brand": "LEAF & HOUR",
+      "name": "ダージリン・ガーデン / シンブリ",
+      "categoryId": "tea",
+      "price": 1700,
+      "description": "高地の茶葉らしい軽やかさを、まずはストレートで。シンブリのブレンドをセージ色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "セージ色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-03-04",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトタブレット / ヨーグルト",
+      "categoryId": "chocolate",
+      "price": 1230,
+      "description": "ヨーグルトのタブレット。カカオバターがなめらかにほどけ、乳の香りが残ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-04-04",
+      "brand": "PLAIN ARC",
+      "name": "ソリテールリング / プリンセス",
+      "categoryId": "jewelry",
+      "price": 36100,
+      "description": "プラチナのソリテールリングを、プリンセスの意匠で仕立てました。細いつめが石を持ち上げ、横からも光を取り込みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのソリテールリングのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-04-04",
+      "brand": "SILLAGE STUDIO",
+      "name": "オリーブ・シャドウ / バジル",
+      "categoryId": "perfume",
+      "price": 7100,
+      "description": "葉を揉んだような青さと、乾いたハーブの香りから、時間が経つにつれてバジルの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黄緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-04-04",
+      "brand": "LEAF & HOUR",
+      "name": "ブレックファスト・ブレンド / アッサム＆ケニア",
+      "categoryId": "tea",
+      "price": 1790,
+      "description": "トーストと合わせたくなる、輪郭のはっきりした朝の紅茶。アッサム＆ケニアのブレンドを白い缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "白い缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-04-04",
+      "brand": "BERRY CACAO",
+      "name": "ルビータブレット / グリオット",
+      "categoryId": "chocolate",
+      "price": 1310,
+      "description": "グリオットのタブレット。赤い果実を思わせるほのかな酸味が広がります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-05-04",
+      "brand": "HALO WORKS",
+      "name": "ベゼルネックレス / ペリドット",
+      "categoryId": "jewelry",
+      "price": 9000,
+      "description": "シルバーのベゼルネックレスを、ペリドットの意匠で仕立てました。丸い覆輪が一粒の石を囲み、胸元で控えめにきらめきます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのベゼルネックレスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-05-04",
+      "brand": "VERDE NOIR",
+      "name": "モス・トレイル / ヒノキ",
+      "categoryId": "perfume",
+      "price": 7600,
+      "description": "雨上がりの樹皮と苔を思わせる湿り気のあるウッディから、時間が経つにつれてヒノキの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "深緑色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-05-04",
+      "brand": "CITRUS KETTLE",
+      "name": "レモン・ブラック / ミント",
+      "categoryId": "tea",
+      "price": 1520,
+      "description": "レモンの皮のほろ苦さが、茶葉のコクを引き締めます。ミントのブレンドを黄色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "黄色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-05-04",
+      "brand": "CACAO FOLD",
+      "name": "ダークボンボン / 黒糖",
+      "categoryId": "chocolate",
+      "price": 1630,
+      "description": "黒糖のボンボン。焙煎したカカオの苦みがすっと立ちます。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-06-04",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクネックレス / ロロ",
+      "categoryId": "jewelry",
+      "price": 15500,
+      "description": "イエローゴールドのリンクネックレスを、ロロの意匠で仕立てました。一コマごとに反射が動く、軽やかなリンクチェーンです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクネックレスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-06-04",
+      "brand": "VERDE NOIR",
+      "name": "サンドストーン / トンカ",
+      "categoryId": "perfume",
+      "price": 7900,
+      "description": "乾いた木と日なたの石を思わせる穏やかな香りから、時間が経つにつれてトンカの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "砂色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-06-04",
+      "brand": "CITRUS KETTLE",
+      "name": "アールグレイ / キームン",
+      "categoryId": "tea",
+      "price": 1610,
+      "description": "ベルガモットの爽やかさが、カップからふわりと立ち上がります。キームンのブレンドを深緑の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "深緑の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-06-04",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクボンボン / ミルクティー",
+      "categoryId": "chocolate",
+      "price": 1710,
+      "description": "ミルクティーのボンボン。ミルクの丸い甘さにカカオがふんわり香ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-07-04",
+      "brand": "LUNE FORME",
+      "name": "ドロップネックレス / 槌目",
+      "categoryId": "jewelry",
+      "price": 12000,
+      "description": "ローズゴールドのドロップネックレスを、槌目の意匠で仕立てました。丸みのある雫のモチーフを、細いピンクゴールドのチェーンに通しました。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのドロップネックレスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-07-04",
+      "brand": "VERDE NOIR",
+      "name": "ダーク・ウッド / ナツメグ",
+      "categoryId": "perfume",
+      "price": 8200,
+      "description": "乾いたカカオ殻と深煎りの木を思わせるビターな立ち上がりから、時間が経つにつれてナツメグの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "濃茶色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-07-04",
+      "brand": "CITRUS KETTLE",
+      "name": "金木犀と紅茶 / 雲南",
+      "categoryId": "tea",
+      "price": 1700,
+      "description": "秋の庭で出会うような甘い金木犀の香りを紅茶葉に重ねました。雲南のブレンドを橙色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "橙色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-07-04",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトボンボン / ゆず",
+      "categoryId": "chocolate",
+      "price": 1790,
+      "description": "ゆずのボンボン。カカオバターがなめらかにほどけ、乳の香りが残ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-08-04",
+      "brand": "PLAIN ARC",
+      "name": "一粒ネックレス / ホワイトトパーズ",
+      "categoryId": "jewelry",
+      "price": 31100,
+      "description": "プラチナの一粒ネックレスを、ホワイトトパーズの意匠で仕立てました。白い地金と透明感のある石が、襟元にひと粒の光を添えます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナの一粒ネックレスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-08-04",
+      "brand": "VERDE NOIR",
+      "name": "タイドプール / ライム",
+      "categoryId": "perfume",
+      "price": 8500,
+      "description": "潮風とユーカリを思わせる冷たい立ち上がりから、時間が経つにつれてライムの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "青緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-08-04",
+      "brand": "CITRUS KETTLE",
+      "name": "白桃と紅茶 / 蜂蜜",
+      "categoryId": "tea",
+      "price": 1790,
+      "description": "熟した白桃を切ったときの甘い香り。冷やすと果実味が引き立ちます。蜂蜜のブレンドを桃色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "桃色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-08-04",
+      "brand": "BERRY CACAO",
+      "name": "ルビーボンボン / 苺バルサミコ",
+      "categoryId": "chocolate",
+      "price": 1870,
+      "description": "苺バルサミコのボンボン。赤い果実を思わせるほのかな酸味が広がります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-09-04",
+      "brand": "HALO WORKS",
+      "name": "ボールスタッドピアス / 砂目",
+      "categoryId": "jewelry",
+      "price": 6700,
+      "description": "シルバーのボールスタッドピアスを、砂目の意匠で仕立てました。耳たぶに沿う丸いフォルムが、小さく光を受け止めます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのボールスタッドピアスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-09-04",
+      "brand": "EAU CALME",
+      "name": "ミルク・リネン / 白茶",
+      "categoryId": "perfume",
+      "price": 9000,
+      "description": "洗いたての白い布のような、柔らかなムスクから、時間が経つにつれて白茶の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "白色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-09-04",
+      "brand": "PETAL LEAF",
+      "name": "ラベンダー・ブラック / オレンジピール",
+      "categoryId": "tea",
+      "price": 1220,
+      "description": "柔らかなラベンダーの香りが、冷めていくカップにも残ります。オレンジピールのブレンドを紫色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紫色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-09-04",
+      "brand": "CACAO FOLD",
+      "name": "ダークトリュフ / 黒胡椒",
+      "categoryId": "chocolate",
+      "price": 1510,
+      "description": "黒胡椒のトリュフ。焙煎したカカオの苦みがすっと立ちます。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-10-04",
+      "brand": "ATELIER ORIEL",
+      "name": "フープピアス / ツイスト",
+      "categoryId": "jewelry",
+      "price": 13000,
+      "description": "イエローゴールドのフープピアスを、ツイストの意匠で仕立てました。小ぶりのフープで、耳元に温かい金色の輪を描きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのフープピアスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-10-04",
+      "brand": "EAU CALME",
+      "name": "ライラック・アワー / セージ",
+      "categoryId": "perfume",
+      "price": 9300,
+      "description": "ライラックとラベンダーの粉をまとったような花の香りから、時間が経つにつれてセージの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "薄紫色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-10-04",
+      "brand": "PETAL LEAF",
+      "name": "ローズペタル / ライチ",
+      "categoryId": "tea",
+      "price": 1310,
+      "description": "バラの花びらを思わせるふくよかな香りを、紅茶葉で支えました。ライチのブレンドをピンクの袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ピンクの袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-10-04",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクトリュフ / アーモンド",
+      "categoryId": "chocolate",
+      "price": 1590,
+      "description": "アーモンドのトリュフ。ミルクの丸い甘さにカカオがふんわり香ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-11-04",
+      "brand": "LUNE FORME",
+      "name": "雫ピアス / サテン",
+      "categoryId": "jewelry",
+      "price": 11500,
+      "description": "ローズゴールドの雫ピアスを、サテンの意匠で仕立てました。温かみのある雫が、顔を動かすたびに小さく揺れます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドの雫ピアスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-11-04",
+      "brand": "EAU CALME",
+      "name": "シルバー・ミスト / 洋梨",
+      "categoryId": "perfume",
+      "price": 9600,
+      "description": "ひんやりした空気を思わせる、透明感のあるミネラル調から、時間が経つにつれて洋梨の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "透明な灰色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-11-04",
+      "brand": "PETAL LEAF",
+      "name": "ブルーフラワー / ベルガモット",
+      "categoryId": "tea",
+      "price": 1400,
+      "description": "青い矢車菊の花びらを散らした、すっきりしたブレンド。ベルガモットのブレンドを青い袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "青い袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-11-04",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトトリュフ / ラベンダー",
+      "categoryId": "chocolate",
+      "price": 1670,
+      "description": "ラベンダーのトリュフ。カカオバターがなめらかにほどけ、乳の香りが残ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-12-04",
+      "brand": "PLAIN ARC",
+      "name": "チェーンピアス / ホワイトトパーズ",
+      "categoryId": "jewelry",
+      "price": 26100,
+      "description": "プラチナのチェーンピアスを、ホワイトトパーズの意匠で仕立てました。細いチェーンの先に小さな石が揺れて、横顔に光が差します。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのチェーンピアスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-12-04",
+      "brand": "EAU CALME",
+      "name": "ブルー・コットン / 白桃",
+      "categoryId": "perfume",
+      "price": 9900,
+      "description": "青い花と水の気配が重なる、軽やかなアクアティックから、時間が経つにつれて白桃の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い青色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-12-04",
+      "brand": "PETAL LEAF",
+      "name": "ジャスミン・ブラック / レモン",
+      "categoryId": "tea",
+      "price": 1490,
+      "description": "ジャスミンの白い花の香りに、紅茶らしい厚みが重なります。レモンのブレンドを淡緑の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "淡緑の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-12-04",
+      "brand": "BERRY CACAO",
+      "name": "ルビートリュフ / ローズ",
+      "categoryId": "chocolate",
+      "price": 1750,
+      "description": "ローズのトリュフ。赤い果実を思わせるほのかな酸味が広がります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-13-04",
+      "brand": "HALO WORKS",
+      "name": "オープンバングル / 鏡面",
+      "categoryId": "jewelry",
+      "price": 10100,
+      "description": "シルバーのオープンバングルを、鏡面の意匠で仕立てました。すっきり開いた銀色のカフが、手首をゆるやかに囲みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのオープンバングルのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-13-04",
+      "brand": "ATELIER VESPER",
+      "name": "カッパー・リーフ / 黒胡椒",
+      "categoryId": "perfume",
+      "price": 10400,
+      "description": "乾いた落ち葉と温かなスパイスを思わせる香りから、時間が経つにつれて黒胡椒の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "銅色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-13-04",
+      "brand": "KETTLE ROOM",
+      "name": "スパイス・チャイ / クローブ",
+      "categoryId": "tea",
+      "price": 1220,
+      "description": "スパイスが鼻に抜ける深い味わい。ミルクで煮出すと角が取れます。クローブのブレンドを茶色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "茶色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-13-04",
+      "brand": "CACAO FOLD",
+      "name": "ダークバーク / 柚子ピール＆胡麻",
+      "categoryId": "chocolate",
+      "price": 1270,
+      "description": "柚子ピール＆胡麻のバーク。焙煎したカカオの苦みがすっと立ちます。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-14-04",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクブレスレット / アンカー",
+      "categoryId": "jewelry",
+      "price": 15000,
+      "description": "イエローゴールドのリンクブレスレットを、アンカーの意匠で仕立てました。長円のリンクを連ねた、袖口から見せたくなるブレスレットです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-14-04",
+      "brand": "ATELIER VESPER",
+      "name": "ハニー・グレーズ / アンバー",
+      "categoryId": "perfume",
+      "price": 10700,
+      "description": "巣蜜を割った瞬間の甘さを閉じ込めた香りから、時間が経つにつれてアンバーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "琥珀色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-14-04",
+      "brand": "KETTLE ROOM",
+      "name": "バニラ・カップ / メープル",
+      "categoryId": "tea",
+      "price": 1310,
+      "description": "バニラの丸い甘い香りをまとった、ミルク向きの紅茶。メープルのブレンドをクリーム色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "クリーム色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-14-04",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクバーク / バナナ＆胡桃",
+      "categoryId": "chocolate",
+      "price": 1350,
+      "description": "バナナ＆胡桃のバーク。ミルクの丸い甘さにカカオがふんわり香ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-15-04",
+      "brand": "LUNE FORME",
+      "name": "チェーンブレスレット / スクリュー",
+      "categoryId": "jewelry",
+      "price": 11000,
+      "description": "ローズゴールドのチェーンブレスレットを、スクリューの意匠で仕立てました。ピンクゴールドの細かなコマが手首に沿ってしなやかに動きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのチェーンブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-15-04",
+      "brand": "ATELIER VESPER",
+      "name": "プラム・ベルベット / カシス",
+      "categoryId": "perfume",
+      "price": 11000,
+      "description": "熟したプラムと赤い花が折り重なる、深みのあるフルーティーから、時間が経つにつれてカシスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "プラム色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-15-04",
+      "brand": "KETTLE ROOM",
+      "name": "赤い果実の紅茶 / ストロベリー",
+      "categoryId": "tea",
+      "price": 1400,
+      "description": "赤い果実を煮詰めたような酸味と甘い香りが広がります。ストロベリーのブレンドをワイン色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ワイン色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-15-04",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトバーク / りんご＆胡桃",
+      "categoryId": "chocolate",
+      "price": 1430,
+      "description": "りんご＆胡桃のバーク。カカオバターがなめらかにほどけ、乳の香りが残ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-16-04",
+      "brand": "PLAIN ARC",
+      "name": "テニスブレスレット / ホワイトトパーズ",
+      "categoryId": "jewelry",
+      "price": 42800,
+      "description": "プラチナのテニスブレスレットを、ホワイトトパーズの意匠で仕立てました。ひと粒ずつ留めた石が、手首の周りで途切れず光ります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのテニスブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-16-04",
+      "brand": "ATELIER VESPER",
+      "name": "ブラック・アトリエ / 黒胡椒",
+      "categoryId": "perfume",
+      "price": 11300,
+      "description": "焦がした木と樹脂がつくる、静かなスモーキー調から、時間が経つにつれて黒胡椒の香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黒色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-16-04",
+      "brand": "KETTLE ROOM",
+      "name": "スモークド・ブラック / 深燻",
+      "categoryId": "tea",
+      "price": 1490,
+      "description": "焚き火を思わせる香りと茶葉の甘い余韻。濃いめにいれて少しずつ。深燻のブレンドを灰色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "灰色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-16-04",
+      "brand": "BERRY CACAO",
+      "name": "ルビーバーク / カシューナッツ＆チェリー",
+      "categoryId": "chocolate",
+      "price": 1510,
+      "description": "カシューナッツ＆チェリーのバーク。赤い果実を思わせるほのかな酸味が広がります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-01-05",
+      "brand": "HALO WORKS",
+      "name": "ワイドバンドリング / 甲丸",
+      "categoryId": "jewelry",
+      "price": 8400,
+      "description": "シルバーのワイドバンドリングを、甲丸の意匠で仕立てました。幅のある銀色の地金が手元に一筋の光をつくります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのワイドバンドリングのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-01-05",
+      "brand": "SILLAGE STUDIO",
+      "name": "レモンピール / ベルガモット",
+      "categoryId": "perfume",
+      "price": 6400,
+      "description": "すりおろしたレモンの皮がはじける、澄んだシトラスから、時間が経つにつれてベルガモットの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "レモン色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-01-05",
+      "brand": "LEAF & HOUR",
+      "name": "アッサム・モーニング / モカルバリ",
+      "categoryId": "tea",
+      "price": 1600,
+      "description": "モルトを思わせる厚みがあり、ミルクを注いでも香りが残ります。モカルバリのブレンドを銅色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "銅色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-01-05",
+      "brand": "CACAO FOLD",
+      "name": "ダークタブレット / 85%",
+      "categoryId": "chocolate",
+      "price": 1120,
+      "description": "85%のタブレット。焙煎したカカオの苦みがすっと立ちます。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-02-05",
+      "brand": "ATELIER ORIEL",
+      "name": "シグネットリング / 細縁",
+      "categoryId": "jewelry",
+      "price": 17400,
+      "description": "イエローゴールドのシグネットリングを、細縁の意匠で仕立てました。つややかな印台が、人さし指のアクセントになります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのシグネットリングのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-02-05",
+      "brand": "SILLAGE STUDIO",
+      "name": "アプリコット・ヴェール / アンバー",
+      "categoryId": "perfume",
+      "price": 6700,
+      "description": "杏の果肉を思わせるまろやかな甘さから、時間が経つにつれてアンバーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い杏色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-02-05",
+      "brand": "LEAF & HOUR",
+      "name": "セイロン・ハイランド / ルフナ",
+      "categoryId": "tea",
+      "price": 1690,
+      "description": "澄んだ琥珀色に、山の空気を思わせるすっきりした渋み。ルフナのブレンドを紺色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紺色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-02-05",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクタブレット / 52%",
+      "categoryId": "chocolate",
+      "price": 1200,
+      "description": "52%のタブレット。ミルクの丸い甘さにカカオがふんわり香ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-03-05",
+      "brand": "LUNE FORME",
+      "name": "スリムリング / ダブルライン",
+      "categoryId": "jewelry",
+      "price": 10800,
+      "description": "ローズゴールドのスリムリングを、ダブルラインの意匠で仕立てました。細身のピンクゴールドは、重ねづけでも色が埋もれません。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのスリムリングのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-03-05",
+      "brand": "SILLAGE STUDIO",
+      "name": "ピオニー・グラス / カシス",
+      "categoryId": "perfume",
+      "price": 7000,
+      "description": "芍薬と朝露を思わせるみずみずしい花の香りから、時間が経つにつれてカシスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "ピンク色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-03-05",
+      "brand": "LEAF & HOUR",
+      "name": "ダージリン・ガーデン / タルボ",
+      "categoryId": "tea",
+      "price": 1780,
+      "description": "高地の茶葉らしい軽やかさを、まずはストレートで。タルボのブレンドをセージ色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "セージ色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-03-05",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトタブレット / レモンオイル",
+      "categoryId": "chocolate",
+      "price": 1280,
+      "description": "レモンオイルのタブレット。カカオバターがなめらかにほどけ、乳の香りが残ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-04-05",
+      "brand": "PLAIN ARC",
+      "name": "ソリテールリング / クッション",
+      "categoryId": "jewelry",
+      "price": 37200,
+      "description": "プラチナのソリテールリングを、クッションの意匠で仕立てました。細いつめが石を持ち上げ、横からも光を取り込みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのソリテールリングのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-04-05",
+      "brand": "SILLAGE STUDIO",
+      "name": "オリーブ・シャドウ / シダー",
+      "categoryId": "perfume",
+      "price": 7300,
+      "description": "葉を揉んだような青さと、乾いたハーブの香りから、時間が経つにつれてシダーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黄緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-04-05",
+      "brand": "LEAF & HOUR",
+      "name": "ブレックファスト・ブレンド / セイロン＆アッサム",
+      "categoryId": "tea",
+      "price": 1870,
+      "description": "トーストと合わせたくなる、輪郭のはっきりした朝の紅茶。セイロン＆アッサムのブレンドを白い缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "白い缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-04-05",
+      "brand": "BERRY CACAO",
+      "name": "ルビータブレット / カシス",
+      "categoryId": "chocolate",
+      "price": 1360,
+      "description": "カシスのタブレット。赤い果実を思わせるほのかな酸味が広がります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-05-05",
+      "brand": "HALO WORKS",
+      "name": "ベゼルネックレス / ガーネット",
+      "categoryId": "jewelry",
+      "price": 9400,
+      "description": "シルバーのベゼルネックレスを、ガーネットの意匠で仕立てました。丸い覆輪が一粒の石を囲み、胸元で控えめにきらめきます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのベゼルネックレスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-05-05",
+      "brand": "VERDE NOIR",
+      "name": "モス・トレイル / パチョリ",
+      "categoryId": "perfume",
+      "price": 7800,
+      "description": "雨上がりの樹皮と苔を思わせる湿り気のあるウッディから、時間が経つにつれてパチョリの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "深緑色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-05-05",
+      "brand": "CITRUS KETTLE",
+      "name": "レモン・ブラック / ゆず",
+      "categoryId": "tea",
+      "price": 1600,
+      "description": "レモンの皮のほろ苦さが、茶葉のコクを引き締めます。ゆずのブレンドを黄色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "黄色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-05-05",
+      "brand": "CACAO FOLD",
+      "name": "ダークボンボン / オレンジ",
+      "categoryId": "chocolate",
+      "price": 1680,
+      "description": "オレンジのボンボン。焙煎したカカオの苦みがすっと立ちます。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-06-05",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクネックレス / アンカー",
+      "categoryId": "jewelry",
+      "price": 15900,
+      "description": "イエローゴールドのリンクネックレスを、アンカーの意匠で仕立てました。一コマごとに反射が動く、軽やかなリンクチェーンです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクネックレスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-06-05",
+      "brand": "VERDE NOIR",
+      "name": "サンドストーン / アイリス",
+      "categoryId": "perfume",
+      "price": 8100,
+      "description": "乾いた木と日なたの石を思わせる穏やかな香りから、時間が経つにつれてアイリスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "砂色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-06-05",
+      "brand": "CITRUS KETTLE",
+      "name": "アールグレイ / ラベンダー",
+      "categoryId": "tea",
+      "price": 1690,
+      "description": "ベルガモットの爽やかさが、カップからふわりと立ち上がります。ラベンダーのブレンドを深緑の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "深緑の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-06-05",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクボンボン / バナナ",
+      "categoryId": "chocolate",
+      "price": 1760,
+      "description": "バナナのボンボン。ミルクの丸い甘さにカカオがふんわり香ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-07-05",
+      "brand": "LUNE FORME",
+      "name": "ドロップネックレス / サテン",
+      "categoryId": "jewelry",
+      "price": 12400,
+      "description": "ローズゴールドのドロップネックレスを、サテンの意匠で仕立てました。丸みのある雫のモチーフを、細いピンクゴールドのチェーンに通しました。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのドロップネックレスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-07-05",
+      "brand": "VERDE NOIR",
+      "name": "ダーク・ウッド / トンカ",
+      "categoryId": "perfume",
+      "price": 8400,
+      "description": "乾いたカカオ殻と深煎りの木を思わせるビターな立ち上がりから、時間が経つにつれてトンカの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "濃茶色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-07-05",
+      "brand": "CITRUS KETTLE",
+      "name": "金木犀と紅茶 / 和紅茶",
+      "categoryId": "tea",
+      "price": 1780,
+      "description": "秋の庭で出会うような甘い金木犀の香りを紅茶葉に重ねました。和紅茶のブレンドを橙色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "橙色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-07-05",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトボンボン / 白桃",
+      "categoryId": "chocolate",
+      "price": 1840,
+      "description": "白桃のボンボン。カカオバターがなめらかにほどけ、乳の香りが残ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-08-05",
+      "brand": "PLAIN ARC",
+      "name": "一粒ネックレス / ホワイトジルコン",
+      "categoryId": "jewelry",
+      "price": 32200,
+      "description": "プラチナの一粒ネックレスを、ホワイトジルコンの意匠で仕立てました。白い地金と透明感のある石が、襟元にひと粒の光を添えます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナの一粒ネックレスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-08-05",
+      "brand": "VERDE NOIR",
+      "name": "タイドプール / ミント",
+      "categoryId": "perfume",
+      "price": 8700,
+      "description": "潮風とユーカリを思わせる冷たい立ち上がりから、時間が経つにつれてミントの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "青緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-08-05",
+      "brand": "CITRUS KETTLE",
+      "name": "白桃と紅茶 / ローズ",
+      "categoryId": "tea",
+      "price": 1870,
+      "description": "熟した白桃を切ったときの甘い香り。冷やすと果実味が引き立ちます。ローズのブレンドを桃色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "桃色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-08-05",
+      "brand": "BERRY CACAO",
+      "name": "ルビーボンボン / ハイビスカス",
+      "categoryId": "chocolate",
+      "price": 1920,
+      "description": "ハイビスカスのボンボン。赤い果実を思わせるほのかな酸味が広がります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-09-05",
+      "brand": "HALO WORKS",
+      "name": "ボールスタッドピアス / 切子",
+      "categoryId": "jewelry",
+      "price": 7100,
+      "description": "シルバーのボールスタッドピアスを、切子の意匠で仕立てました。耳たぶに沿う丸いフォルムが、小さく光を受け止めます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのボールスタッドピアスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-09-05",
+      "brand": "EAU CALME",
+      "name": "ミルク・リネン / ミルク",
+      "categoryId": "perfume",
+      "price": 9200,
+      "description": "洗いたての白い布のような、柔らかなムスクから、時間が経つにつれてミルクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "白色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-09-05",
+      "brand": "PETAL LEAF",
+      "name": "ラベンダー・ブラック / 白桃",
+      "categoryId": "tea",
+      "price": 1300,
+      "description": "柔らかなラベンダーの香りが、冷めていくカップにも残ります。白桃のブレンドを紫色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紫色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-09-05",
+      "brand": "CACAO FOLD",
+      "name": "ダークトリュフ / ラム",
+      "categoryId": "chocolate",
+      "price": 1560,
+      "description": "ラムのトリュフ。焙煎したカカオの苦みがすっと立ちます。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-10-05",
+      "brand": "ATELIER ORIEL",
+      "name": "フープピアス / ミル打ち",
+      "categoryId": "jewelry",
+      "price": 13400,
+      "description": "イエローゴールドのフープピアスを、ミル打ちの意匠で仕立てました。小ぶりのフープで、耳元に温かい金色の輪を描きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのフープピアスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-10-05",
+      "brand": "EAU CALME",
+      "name": "ライラック・アワー / ホワイトムスク",
+      "categoryId": "perfume",
+      "price": 9500,
+      "description": "ライラックとラベンダーの粉をまとったような花の香りから、時間が経つにつれてホワイトムスクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "薄紫色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-10-05",
+      "brand": "PETAL LEAF",
+      "name": "ローズペタル / バニラ",
+      "categoryId": "tea",
+      "price": 1390,
+      "description": "バラの花びらを思わせるふくよかな香りを、紅茶葉で支えました。バニラのブレンドをピンクの袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ピンクの袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-10-05",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクトリュフ / きなこ",
+      "categoryId": "chocolate",
+      "price": 1640,
+      "description": "きなこのトリュフ。ミルクの丸い甘さにカカオがふんわり香ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-11-05",
+      "brand": "LUNE FORME",
+      "name": "雫ピアス / 槌目",
+      "categoryId": "jewelry",
+      "price": 11900,
+      "description": "ローズゴールドの雫ピアスを、槌目の意匠で仕立てました。温かみのある雫が、顔を動かすたびに小さく揺れます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドの雫ピアスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-11-05",
+      "brand": "EAU CALME",
+      "name": "シルバー・ミスト / ベチバー",
+      "categoryId": "perfume",
+      "price": 9800,
+      "description": "ひんやりした空気を思わせる、透明感のあるミネラル調から、時間が経つにつれてベチバーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "透明な灰色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-11-05",
+      "brand": "PETAL LEAF",
+      "name": "ブルーフラワー / カシス",
+      "categoryId": "tea",
+      "price": 1480,
+      "description": "青い矢車菊の花びらを散らした、すっきりしたブレンド。カシスのブレンドを青い袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "青い袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-11-05",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトトリュフ / ライチ",
+      "categoryId": "chocolate",
+      "price": 1720,
+      "description": "ライチのトリュフ。カカオバターがなめらかにほどけ、乳の香りが残ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-12-05",
+      "brand": "PLAIN ARC",
+      "name": "チェーンピアス / ホワイトジルコン",
+      "categoryId": "jewelry",
+      "price": 27200,
+      "description": "プラチナのチェーンピアスを、ホワイトジルコンの意匠で仕立てました。細いチェーンの先に小さな石が揺れて、横顔に光が差します。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのチェーンピアスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-12-05",
+      "brand": "EAU CALME",
+      "name": "ブルー・コットン / ライラック",
+      "categoryId": "perfume",
+      "price": 10100,
+      "description": "青い花と水の気配が重なる、軽やかなアクアティックから、時間が経つにつれてライラックの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い青色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-12-05",
+      "brand": "PETAL LEAF",
+      "name": "ジャスミン・ブラック / ミント",
+      "categoryId": "tea",
+      "price": 1570,
+      "description": "ジャスミンの白い花の香りに、紅茶らしい厚みが重なります。ミントのブレンドを淡緑の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "淡緑の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-12-05",
+      "brand": "BERRY CACAO",
+      "name": "ルビートリュフ / ピンクグレープフルーツ",
+      "categoryId": "chocolate",
+      "price": 1800,
+      "description": "ピンクグレープフルーツのトリュフ。赤い果実を思わせるほのかな酸味が広がります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-13-05",
+      "brand": "HALO WORKS",
+      "name": "オープンバングル / 槌目",
+      "categoryId": "jewelry",
+      "price": 10500,
+      "description": "シルバーのオープンバングルを、槌目の意匠で仕立てました。すっきり開いた銀色のカフが、手首をゆるやかに囲みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのオープンバングルのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-13-05",
+      "brand": "ATELIER VESPER",
+      "name": "カッパー・リーフ / ジンジャー",
+      "categoryId": "perfume",
+      "price": 10600,
+      "description": "乾いた落ち葉と温かなスパイスを思わせる香りから、時間が経つにつれてジンジャーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "銅色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-13-05",
+      "brand": "KETTLE ROOM",
+      "name": "スパイス・チャイ / シナモン",
+      "categoryId": "tea",
+      "price": 1300,
+      "description": "スパイスが鼻に抜ける深い味わい。ミルクで煮出すと角が取れます。シナモンのブレンドを茶色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "茶色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-13-05",
+      "brand": "CACAO FOLD",
+      "name": "ダークバーク / チェリー＆ペカン",
+      "categoryId": "chocolate",
+      "price": 1320,
+      "description": "チェリー＆ペカンのバーク。焙煎したカカオの苦みがすっと立ちます。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-14-05",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクブレスレット / ダブルリンク",
+      "categoryId": "jewelry",
+      "price": 15400,
+      "description": "イエローゴールドのリンクブレスレットを、ダブルリンクの意匠で仕立てました。長円のリンクを連ねた、袖口から見せたくなるブレスレットです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-14-05",
+      "brand": "ATELIER VESPER",
+      "name": "ハニー・グレーズ / オレンジブロッサム",
+      "categoryId": "perfume",
+      "price": 10900,
+      "description": "巣蜜を割った瞬間の甘さを閉じ込めた香りから、時間が経つにつれてオレンジブロッサムの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "琥珀色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-14-05",
+      "brand": "KETTLE ROOM",
+      "name": "バニラ・カップ / トンカ",
+      "categoryId": "tea",
+      "price": 1390,
+      "description": "バニラの丸い甘い香りをまとった、ミルク向きの紅茶。トンカのブレンドをクリーム色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "クリーム色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-14-05",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクバーク / カシューナッツ＆マンゴー",
+      "categoryId": "chocolate",
+      "price": 1400,
+      "description": "カシューナッツ＆マンゴーのバーク。ミルクの丸い甘さにカカオがふんわり香ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-15-05",
+      "brand": "LUNE FORME",
+      "name": "チェーンブレスレット / フィガロ",
+      "categoryId": "jewelry",
+      "price": 11400,
+      "description": "ローズゴールドのチェーンブレスレットを、フィガロの意匠で仕立てました。ピンクゴールドの細かなコマが手首に沿ってしなやかに動きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのチェーンブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-15-05",
+      "brand": "ATELIER VESPER",
+      "name": "プラム・ベルベット / サンダルウッド",
+      "categoryId": "perfume",
+      "price": 11200,
+      "description": "熟したプラムと赤い花が折り重なる、深みのあるフルーティーから、時間が経つにつれてサンダルウッドの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "プラム色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-15-05",
+      "brand": "KETTLE ROOM",
+      "name": "赤い果実の紅茶 / ハイビスカス",
+      "categoryId": "tea",
+      "price": 1480,
+      "description": "赤い果実を煮詰めたような酸味と甘い香りが広がります。ハイビスカスのブレンドをワイン色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ワイン色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-15-05",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトバーク / 白桃＆カシューナッツ",
+      "categoryId": "chocolate",
+      "price": 1480,
+      "description": "白桃＆カシューナッツのバーク。カカオバターがなめらかにほどけ、乳の香りが残ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-16-05",
+      "brand": "PLAIN ARC",
+      "name": "テニスブレスレット / ホワイトジルコン",
+      "categoryId": "jewelry",
+      "price": 43900,
+      "description": "プラチナのテニスブレスレットを、ホワイトジルコンの意匠で仕立てました。ひと粒ずつ留めた石が、手首の周りで途切れず光ります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのテニスブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-16-05",
+      "brand": "ATELIER VESPER",
+      "name": "ブラック・アトリエ / レザー",
+      "categoryId": "perfume",
+      "price": 11500,
+      "description": "焦がした木と樹脂がつくる、静かなスモーキー調から、時間が経つにつれてレザーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黒色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-16-05",
+      "brand": "KETTLE ROOM",
+      "name": "スモークド・ブラック / キームン＆燻香",
+      "categoryId": "tea",
+      "price": 1570,
+      "description": "焚き火を思わせる香りと茶葉の甘い余韻。濃いめにいれて少しずつ。キームン＆燻香のブレンドを灰色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "灰色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-16-05",
+      "brand": "BERRY CACAO",
+      "name": "ルビーバーク / ペカン＆カシス",
+      "categoryId": "chocolate",
+      "price": 1560,
+      "description": "ペカン＆カシスのバーク。赤い果実を思わせるほのかな酸味が広がります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-01-06",
+      "brand": "HALO WORKS",
+      "name": "ワイドバンドリング / 砂目",
+      "categoryId": "jewelry",
+      "price": 8800,
+      "description": "シルバーのワイドバンドリングを、砂目の意匠で仕立てました。幅のある銀色の地金が手元に一筋の光をつくります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのワイドバンドリングのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-01-06",
+      "brand": "SILLAGE STUDIO",
+      "name": "レモンピール / バーベナ",
+      "categoryId": "perfume",
+      "price": 6600,
+      "description": "すりおろしたレモンの皮がはじける、澄んだシトラスから、時間が経つにつれてバーベナの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "レモン色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-01-06",
+      "brand": "LEAF & HOUR",
+      "name": "アッサム・モーニング / ハティアリ",
+      "categoryId": "tea",
+      "price": 1680,
+      "description": "モルトを思わせる厚みがあり、ミルクを注いでも香りが残ります。ハティアリのブレンドを銅色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "銅色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-01-06",
+      "brand": "CACAO FOLD",
+      "name": "ダークタブレット / 90%",
+      "categoryId": "chocolate",
+      "price": 1170,
+      "description": "90%のタブレット。焙煎したカカオの苦みがすっと立ちます。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-02-06",
+      "brand": "ATELIER ORIEL",
+      "name": "シグネットリング / 小判",
+      "categoryId": "jewelry",
+      "price": 17800,
+      "description": "イエローゴールドのシグネットリングを、小判の意匠で仕立てました。つややかな印台が、人さし指のアクセントになります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのシグネットリングのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-02-06",
+      "brand": "SILLAGE STUDIO",
+      "name": "アプリコット・ヴェール / ムスク",
+      "categoryId": "perfume",
+      "price": 6900,
+      "description": "杏の果肉を思わせるまろやかな甘さから、時間が経つにつれてムスクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い杏色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-02-06",
+      "brand": "LEAF & HOUR",
+      "name": "セイロン・ハイランド / サバラガムワ",
+      "categoryId": "tea",
+      "price": 1770,
+      "description": "澄んだ琥珀色に、山の空気を思わせるすっきりした渋み。サバラガムワのブレンドを紺色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紺色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-02-06",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクタブレット / 焦がしミルク",
+      "categoryId": "chocolate",
+      "price": 1250,
+      "description": "焦がしミルクのタブレット。ミルクの丸い甘さにカカオがふんわり香ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-03-06",
+      "brand": "LUNE FORME",
+      "name": "スリムリング / 波形",
+      "categoryId": "jewelry",
+      "price": 11200,
+      "description": "ローズゴールドのスリムリングを、波形の意匠で仕立てました。細身のピンクゴールドは、重ねづけでも色が埋もれません。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのスリムリングのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-03-06",
+      "brand": "SILLAGE STUDIO",
+      "name": "ピオニー・グラス / ムスク",
+      "categoryId": "perfume",
+      "price": 7200,
+      "description": "芍薬と朝露を思わせるみずみずしい花の香りから、時間が経つにつれてムスクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "ピンク色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-03-06",
+      "brand": "LEAF & HOUR",
+      "name": "ダージリン・ガーデン / キャッスルトン",
+      "categoryId": "tea",
+      "price": 1860,
+      "description": "高地の茶葉らしい軽やかさを、まずはストレートで。キャッスルトンのブレンドをセージ色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "セージ色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-03-06",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトタブレット / 練乳",
+      "categoryId": "chocolate",
+      "price": 1330,
+      "description": "練乳のタブレット。カカオバターがなめらかにほどけ、乳の香りが残ります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-04-06",
+      "brand": "PLAIN ARC",
+      "name": "ソリテールリング / マーキス",
+      "categoryId": "jewelry",
+      "price": 38300,
+      "description": "プラチナのソリテールリングを、マーキスの意匠で仕立てました。細いつめが石を持ち上げ、横からも光を取り込みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのソリテールリングのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-04-06",
+      "brand": "SILLAGE STUDIO",
+      "name": "オリーブ・シャドウ / 青いイチジク",
+      "categoryId": "perfume",
+      "price": 7500,
+      "description": "葉を揉んだような青さと、乾いたハーブの香りから、時間が経つにつれて青いイチジクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黄緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-04-06",
+      "brand": "LEAF & HOUR",
+      "name": "ブレックファスト・ブレンド / キームン＆セイロン",
+      "categoryId": "tea",
+      "price": 1950,
+      "description": "トーストと合わせたくなる、輪郭のはっきりした朝の紅茶。キームン＆セイロンのブレンドを白い缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "白い缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-04-06",
+      "brand": "BERRY CACAO",
+      "name": "ルビータブレット / フランボワーズビネガー",
+      "categoryId": "chocolate",
+      "price": 1410,
+      "description": "フランボワーズビネガーのタブレット。赤い果実を思わせるほのかな酸味が広がります。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-05-06",
+      "brand": "HALO WORKS",
+      "name": "ベゼルネックレス / シトリン",
+      "categoryId": "jewelry",
+      "price": 9800,
+      "description": "シルバーのベゼルネックレスを、シトリンの意匠で仕立てました。丸い覆輪が一粒の石を囲み、胸元で控えめにきらめきます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのベゼルネックレスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-05-06",
+      "brand": "VERDE NOIR",
+      "name": "モス・トレイル / シダー",
+      "categoryId": "perfume",
+      "price": 8000,
+      "description": "雨上がりの樹皮と苔を思わせる湿り気のあるウッディから、時間が経つにつれてシダーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "深緑色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-05-06",
+      "brand": "CITRUS KETTLE",
+      "name": "レモン・ブラック / レモングラス",
+      "categoryId": "tea",
+      "price": 1680,
+      "description": "レモンの皮のほろ苦さが、茶葉のコクを引き締めます。レモングラスのブレンドを黄色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "黄色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-05-06",
+      "brand": "CACAO FOLD",
+      "name": "ダークボンボン / カカオ果肉",
+      "categoryId": "chocolate",
+      "price": 1730,
+      "description": "カカオ果肉のボンボン。焙煎したカカオの苦みがすっと立ちます。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-06-06",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクネックレス / フラット",
+      "categoryId": "jewelry",
+      "price": 16300,
+      "description": "イエローゴールドのリンクネックレスを、フラットの意匠で仕立てました。一コマごとに反射が動く、軽やかなリンクチェーンです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクネックレスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-06-06",
+      "brand": "VERDE NOIR",
+      "name": "サンドストーン / ソフトレザー",
+      "categoryId": "perfume",
+      "price": 8300,
+      "description": "乾いた木と日なたの石を思わせる穏やかな香りから、時間が経つにつれてソフトレザーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "砂色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-06-06",
+      "brand": "CITRUS KETTLE",
+      "name": "アールグレイ / クリーム",
+      "categoryId": "tea",
+      "price": 1770,
+      "description": "ベルガモットの爽やかさが、カップからふわりと立ち上がります。クリームのブレンドを深緑の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "深緑の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-06-06",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクボンボン / 塩バター",
+      "categoryId": "chocolate",
+      "price": 1810,
+      "description": "塩バターのボンボン。ミルクの丸い甘さにカカオがふんわり香ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-07-06",
+      "brand": "LUNE FORME",
+      "name": "ドロップネックレス / 鏡面",
+      "categoryId": "jewelry",
+      "price": 12800,
+      "description": "ローズゴールドのドロップネックレスを、鏡面の意匠で仕立てました。丸みのある雫のモチーフを、細いピンクゴールドのチェーンに通しました。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのドロップネックレスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-07-06",
+      "brand": "VERDE NOIR",
+      "name": "ダーク・ウッド / バニラ",
+      "categoryId": "perfume",
+      "price": 8600,
+      "description": "乾いたカカオ殻と深煎りの木を思わせるビターな立ち上がりから、時間が経つにつれてバニラの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "濃茶色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-07-06",
+      "brand": "CITRUS KETTLE",
+      "name": "金木犀と紅茶 / キームン",
+      "categoryId": "tea",
+      "price": 1860,
+      "description": "秋の庭で出会うような甘い金木犀の香りを紅茶葉に重ねました。キームンのブレンドを橙色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "橙色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-07-06",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトボンボン / アールグレイ",
+      "categoryId": "chocolate",
+      "price": 1890,
+      "description": "アールグレイのボンボン。カカオバターがなめらかにほどけ、乳の香りが残ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-08-06",
+      "brand": "PLAIN ARC",
+      "name": "一粒ネックレス / ホワイトスピネル",
+      "categoryId": "jewelry",
+      "price": 33300,
+      "description": "プラチナの一粒ネックレスを、ホワイトスピネルの意匠で仕立てました。白い地金と透明感のある石が、襟元にひと粒の光を添えます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナの一粒ネックレスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-08-06",
+      "brand": "VERDE NOIR",
+      "name": "タイドプール / アンブレット",
+      "categoryId": "perfume",
+      "price": 8900,
+      "description": "潮風とユーカリを思わせる冷たい立ち上がりから、時間が経つにつれてアンブレットの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "青緑色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-08-06",
+      "brand": "CITRUS KETTLE",
+      "name": "白桃と紅茶 / アプリコット",
+      "categoryId": "tea",
+      "price": 1950,
+      "description": "熟した白桃を切ったときの甘い香り。冷やすと果実味が引き立ちます。アプリコットのブレンドを桃色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "桃色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-08-06",
+      "brand": "BERRY CACAO",
+      "name": "ルビーボンボン / ローズ",
+      "categoryId": "chocolate",
+      "price": 1970,
+      "description": "ローズのボンボン。赤い果実を思わせるほのかな酸味が広がります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-09-06",
+      "brand": "HALO WORKS",
+      "name": "ボールスタッドピアス / ライン",
+      "categoryId": "jewelry",
+      "price": 7500,
+      "description": "シルバーのボールスタッドピアスを、ラインの意匠で仕立てました。耳たぶに沿う丸いフォルムが、小さく光を受け止めます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのボールスタッドピアスのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-09-06",
+      "brand": "EAU CALME",
+      "name": "ミルク・リネン / コットンフラワー",
+      "categoryId": "perfume",
+      "price": 9400,
+      "description": "洗いたての白い布のような、柔らかなムスクから、時間が経つにつれてコットンフラワーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "白色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-09-06",
+      "brand": "PETAL LEAF",
+      "name": "ラベンダー・ブラック / レモン",
+      "categoryId": "tea",
+      "price": 1380,
+      "description": "柔らかなラベンダーの香りが、冷めていくカップにも残ります。レモンのブレンドを紫色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "紫色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-09-06",
+      "brand": "CACAO FOLD",
+      "name": "ダークトリュフ / ほうじ茶",
+      "categoryId": "chocolate",
+      "price": 1610,
+      "description": "ほうじ茶のトリュフ。焙煎したカカオの苦みがすっと立ちます。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-10-06",
+      "brand": "ATELIER ORIEL",
+      "name": "フープピアス / オーバル",
+      "categoryId": "jewelry",
+      "price": 13800,
+      "description": "イエローゴールドのフープピアスを、オーバルの意匠で仕立てました。小ぶりのフープで、耳元に温かい金色の輪を描きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのフープピアスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-10-06",
+      "brand": "EAU CALME",
+      "name": "ライラック・アワー / アイリス",
+      "categoryId": "perfume",
+      "price": 9700,
+      "description": "ライラックとラベンダーの粉をまとったような花の香りから、時間が経つにつれてアイリスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "薄紫色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-10-06",
+      "brand": "PETAL LEAF",
+      "name": "ローズペタル / アールグレイ",
+      "categoryId": "tea",
+      "price": 1470,
+      "description": "バラの花びらを思わせるふくよかな香りを、紅茶葉で支えました。アールグレイのブレンドをピンクの袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ピンクの袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-10-06",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクトリュフ / メープル",
+      "categoryId": "chocolate",
+      "price": 1690,
+      "description": "メープルのトリュフ。ミルクの丸い甘さにカカオがふんわり香ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-11-06",
+      "brand": "LUNE FORME",
+      "name": "雫ピアス / 細線",
+      "categoryId": "jewelry",
+      "price": 12300,
+      "description": "ローズゴールドの雫ピアスを、細線の意匠で仕立てました。温かみのある雫が、顔を動かすたびに小さく揺れます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドの雫ピアスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-11-06",
+      "brand": "EAU CALME",
+      "name": "シルバー・ミスト / ジュニパー",
+      "categoryId": "perfume",
+      "price": 10000,
+      "description": "ひんやりした空気を思わせる、透明感のあるミネラル調から、時間が経つにつれてジュニパーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "透明な灰色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-11-06",
+      "brand": "PETAL LEAF",
+      "name": "ブルーフラワー / ブルーベリー",
+      "categoryId": "tea",
+      "price": 1560,
+      "description": "青い矢車菊の花びらを散らした、すっきりしたブレンド。ブルーベリーのブレンドを青い袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "青い袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-11-06",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトトリュフ / ホワイトラム",
+      "categoryId": "chocolate",
+      "price": 1770,
+      "description": "ホワイトラムのトリュフ。カカオバターがなめらかにほどけ、乳の香りが残ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-12-06",
+      "brand": "PLAIN ARC",
+      "name": "チェーンピアス / ホワイトスピネル",
+      "categoryId": "jewelry",
+      "price": 28300,
+      "description": "プラチナのチェーンピアスを、ホワイトスピネルの意匠で仕立てました。細いチェーンの先に小さな石が揺れて、横顔に光が差します。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのチェーンピアスのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-12-06",
+      "brand": "EAU CALME",
+      "name": "ブルー・コットン / シーソルト",
+      "categoryId": "perfume",
+      "price": 10300,
+      "description": "青い花と水の気配が重なる、軽やかなアクアティックから、時間が経つにつれてシーソルトの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "淡い青色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-12-06",
+      "brand": "PETAL LEAF",
+      "name": "ジャスミン・ブラック / ライチ",
+      "categoryId": "tea",
+      "price": 1650,
+      "description": "ジャスミンの白い花の香りに、紅茶らしい厚みが重なります。ライチのブレンドを淡緑の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "淡緑の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-12-06",
+      "brand": "BERRY CACAO",
+      "name": "ルビートリュフ / 赤すぐり",
+      "categoryId": "chocolate",
+      "price": 1850,
+      "description": "赤すぐりのトリュフ。赤い果実を思わせるほのかな酸味が広がります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-13-06",
+      "brand": "HALO WORKS",
+      "name": "オープンバングル / 面取り",
+      "categoryId": "jewelry",
+      "price": 10900,
+      "description": "シルバーのオープンバングルを、面取りの意匠で仕立てました。すっきり開いた銀色のカフが、手首をゆるやかに囲みます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのオープンバングルのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-13-06",
+      "brand": "ATELIER VESPER",
+      "name": "カッパー・リーフ / カルダモン",
+      "categoryId": "perfume",
+      "price": 10800,
+      "description": "乾いた落ち葉と温かなスパイスを思わせる香りから、時間が経つにつれてカルダモンの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "銅色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-13-06",
+      "brand": "KETTLE ROOM",
+      "name": "スパイス・チャイ / 黒胡椒",
+      "categoryId": "tea",
+      "price": 1380,
+      "description": "スパイスが鼻に抜ける深い味わい。ミルクで煮出すと角が取れます。黒胡椒のブレンドを茶色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "茶色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-13-06",
+      "brand": "CACAO FOLD",
+      "name": "ダークバーク / オレンジ＆ヘーゼル",
+      "categoryId": "chocolate",
+      "price": 1370,
+      "description": "オレンジ＆ヘーゼルのバーク。焙煎したカカオの苦みがすっと立ちます。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-14-06",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクブレスレット / フラット",
+      "categoryId": "jewelry",
+      "price": 15800,
+      "description": "イエローゴールドのリンクブレスレットを、フラットの意匠で仕立てました。長円のリンクを連ねた、袖口から見せたくなるブレスレットです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-14-06",
+      "brand": "ATELIER VESPER",
+      "name": "ハニー・グレーズ / ミモザ",
+      "categoryId": "perfume",
+      "price": 11100,
+      "description": "巣蜜を割った瞬間の甘さを閉じ込めた香りから、時間が経つにつれてミモザの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "琥珀色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-14-06",
+      "brand": "KETTLE ROOM",
+      "name": "バニラ・カップ / カカオ",
+      "categoryId": "tea",
+      "price": 1470,
+      "description": "バニラの丸い甘い香りをまとった、ミルク向きの紅茶。カカオのブレンドをクリーム色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "クリーム色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-14-06",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクバーク / クランベリー＆ヘーゼル",
+      "categoryId": "chocolate",
+      "price": 1450,
+      "description": "クランベリー＆ヘーゼルのバーク。ミルクの丸い甘さにカカオがふんわり香ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-15-06",
+      "brand": "LUNE FORME",
+      "name": "チェーンブレスレット / ダブルリンク",
+      "categoryId": "jewelry",
+      "price": 11800,
+      "description": "ローズゴールドのチェーンブレスレットを、ダブルリンクの意匠で仕立てました。ピンクゴールドの細かなコマが手首に沿ってしなやかに動きます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドのチェーンブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-15-06",
+      "brand": "ATELIER VESPER",
+      "name": "プラム・ベルベット / オーキッド",
+      "categoryId": "perfume",
+      "price": 11400,
+      "description": "熟したプラムと赤い花が折り重なる、深みのあるフルーティーから、時間が経つにつれてオーキッドの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "プラム色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-15-06",
+      "brand": "KETTLE ROOM",
+      "name": "赤い果実の紅茶 / クランベリー",
+      "categoryId": "tea",
+      "price": 1560,
+      "description": "赤い果実を煮詰めたような酸味と甘い香りが広がります。クランベリーのブレンドをワイン色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "ワイン色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-15-06",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトバーク / ココナッツ＆パイン",
+      "categoryId": "chocolate",
+      "price": 1530,
+      "description": "ココナッツ＆パインのバーク。カカオバターがなめらかにほどけ、乳の香りが残ります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-16-06",
+      "brand": "PLAIN ARC",
+      "name": "テニスブレスレット / ホワイトスピネル",
+      "categoryId": "jewelry",
+      "price": 45000,
+      "description": "プラチナのテニスブレスレットを、ホワイトスピネルの意匠で仕立てました。ひと粒ずつ留めた石が、手首の周りで途切れず光ります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのテニスブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-16-06",
+      "brand": "ATELIER VESPER",
+      "name": "ブラック・アトリエ / タバコリーフ",
+      "categoryId": "perfume",
+      "price": 11700,
+      "description": "焦がした木と樹脂がつくる、静かなスモーキー調から、時間が経つにつれてタバコリーフの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黒色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-16-06",
+      "brand": "KETTLE ROOM",
+      "name": "スモークド・ブラック / プルーン",
+      "categoryId": "tea",
+      "price": 1650,
+      "description": "焚き火を思わせる香りと茶葉の甘い余韻。濃いめにいれて少しずつ。プルーンのブレンドを灰色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "灰色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-16-06",
+      "brand": "BERRY CACAO",
+      "name": "ルビーバーク / ヘーゼル＆赤すぐり",
+      "categoryId": "chocolate",
+      "price": 1610,
+      "description": "ヘーゼル＆赤すぐりのバーク。赤い果実を思わせるほのかな酸味が広がります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-01-07",
+      "brand": "HALO WORKS",
+      "name": "ワイドバンドリング / 面取り",
+      "categoryId": "jewelry",
+      "price": 9200,
+      "description": "シルバーのワイドバンドリングを、面取りの意匠で仕立てました。幅のある銀色の地金が手元に一筋の光をつくります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "シルバーのワイドバンドリングのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-01-07",
+      "brand": "SILLAGE STUDIO",
+      "name": "レモンピール / ホワイトムスク",
+      "categoryId": "perfume",
+      "price": 6800,
+      "description": "すりおろしたレモンの皮がはじける、澄んだシトラスから、時間が経つにつれてホワイトムスクの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "レモン色の香水ボトル",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-01-07",
+      "brand": "LEAF & HOUR",
+      "name": "アッサム・モーニング / ドゥームルドゥラン",
+      "categoryId": "tea",
+      "price": 1760,
+      "description": "モルトを思わせる厚みがあり、ミルクを注いでも香りが残ります。ドゥームルドゥランのブレンドを銅色の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "銅色の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-01-07",
+      "brand": "CACAO FOLD",
+      "name": "ダークタブレット / カカオニブ",
+      "categoryId": "chocolate",
+      "price": 1220,
+      "description": "カカオニブのタブレット。焙煎したカカオの苦みがすっと立ちます。一片ずつ折って味わえる板チョコです。内容量50g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ダークチョコレートのタブレットのシリーズイメージ",
+        "tile": {
+          "column": 0,
+          "row": 0,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-06-07",
+      "brand": "ATELIER ORIEL",
+      "name": "リンクネックレス / ペーパークリップ",
+      "categoryId": "jewelry",
+      "price": 16700,
+      "description": "イエローゴールドのリンクネックレスを、ペーパークリップの意匠で仕立てました。一コマごとに反射が動く、軽やかなリンクチェーンです。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "イエローゴールドのリンクネックレスのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-06-07",
+      "brand": "VERDE NOIR",
+      "name": "サンドストーン / カシミアウッド",
+      "categoryId": "perfume",
+      "price": 8500,
+      "description": "乾いた木と日なたの石を思わせる穏やかな香りから、時間が経つにつれてカシミアウッドの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "砂色の香水ボトル",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-06-07",
+      "brand": "CITRUS KETTLE",
+      "name": "アールグレイ / スモーキー",
+      "categoryId": "tea",
+      "price": 1850,
+      "description": "ベルガモットの爽やかさが、カップからふわりと立ち上がります。スモーキーのブレンドを深緑の缶に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "深緑の缶に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-06-07",
+      "brand": "MAISON TABLETTE",
+      "name": "ミルクボンボン / 麦芽",
+      "categoryId": "chocolate",
+      "price": 1860,
+      "description": "麦芽のボンボン。ミルクの丸い甘さにカカオがふんわり香ります。薄いシェルをかじると、中からフィリングがほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ミルクチョコレートのボンボンのシリーズイメージ",
+        "tile": {
+          "column": 1,
+          "row": 1,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-11-07",
+      "brand": "LUNE FORME",
+      "name": "雫ピアス / ダブルドロップ",
+      "categoryId": "jewelry",
+      "price": 12700,
+      "description": "ローズゴールドの雫ピアスを、ダブルドロップの意匠で仕立てました。温かみのある雫が、顔を動かすたびに小さく揺れます。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "ローズゴールドの雫ピアスのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-11-07",
+      "brand": "EAU CALME",
+      "name": "シルバー・ミスト / アイリス",
+      "categoryId": "perfume",
+      "price": 10200,
+      "description": "ひんやりした空気を思わせる、透明感のあるミネラル調から、時間が経つにつれてアイリスの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "透明な灰色の香水ボトル",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-11-07",
+      "brand": "PETAL LEAF",
+      "name": "ブルーフラワー / 白桃",
+      "categoryId": "tea",
+      "price": 1640,
+      "description": "青い矢車菊の花びらを散らした、すっきりしたブレンド。白桃のブレンドを青い袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "青い袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-11-07",
+      "brand": "MILK & MOLD",
+      "name": "ホワイトトリュフ / 焦がし砂糖",
+      "categoryId": "chocolate",
+      "price": 1820,
+      "description": "焦がし砂糖のトリュフ。カカオバターがなめらかにほどけ、乳の香りが残ります。丸めたガナッシュがひと口でほどけます。4粒入り。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ホワイトチョコレートのトリュフのシリーズイメージ",
+        "tile": {
+          "column": 2,
+          "row": 2,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "jewelry-16-07",
+      "brand": "PLAIN ARC",
+      "name": "テニスブレスレット / キュービックジルコニア",
+      "categoryId": "jewelry",
+      "price": 46100,
+      "description": "プラチナのテニスブレスレットを、キュービックジルコニアの意匠で仕立てました。ひと粒ずつ留めた石が、手首の周りで途切れず光ります。",
+      "image": {
+        "src": "images/catalog-jewelry.jpg",
+        "alt": "プラチナのテニスブレスレットのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "perfume-16-07",
+      "brand": "ATELIER VESPER",
+      "name": "ブラック・アトリエ / 焦がしアンバー",
+      "categoryId": "perfume",
+      "price": 11900,
+      "description": "焦がした木と樹脂がつくる、静かなスモーキー調から、時間が経つにつれて焦がしアンバーの香りへ。30mLのオードパルファム。",
+      "image": {
+        "src": "images/catalog-perfume.jpg",
+        "alt": "黒色の香水ボトル",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "tea-16-07",
+      "brand": "KETTLE ROOM",
+      "name": "スモークド・ブラック / 黒胡椒",
+      "categoryId": "tea",
+      "price": 1730,
+      "description": "焚き火を思わせる香りと茶葉の甘い余韻。濃いめにいれて少しずつ。黒胡椒のブレンドを灰色の袋に詰めました。茶葉50g。",
+      "image": {
+        "src": "images/catalog-tea.jpg",
+        "alt": "灰色の袋に入った紅茶のシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
+        }
+      }
+    },
+    {
+      "id": "chocolate-16-07",
+      "brand": "BERRY CACAO",
+      "name": "ルビーバーク / マカダミア＆柚子",
+      "categoryId": "chocolate",
+      "price": 1660,
+      "description": "マカダミア＆柚子のバーク。赤い果実を思わせるほのかな酸味が広がります。薄く伸ばして割ったチョコに、ナッツやドライフルーツがのぞきます。内容量60g。",
+      "image": {
+        "src": "images/catalog-chocolate.jpg",
+        "alt": "ルビーチョコレートのバークのシリーズイメージ",
+        "tile": {
+          "column": 3,
+          "row": 3,
+          "columns": 4,
+          "rows": 4
         }
       }
     }
