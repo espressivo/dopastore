@@ -17,9 +17,13 @@ npm run dev
 - `products` の配列順が「おすすめ順」です。各商品には一意な `id`、`brand`、`name`、カテゴリーを参照する `categoryId`、円単位の整数 `price`、`description`、画像の `src` と `alt` を指定します。
 - 商品画像の `tile` は任意です。写真をまとめた画像を使う場合にグリッド全体の `columns` と `rows`、左上を 0 とする位置 `column` と `row` を指定します。単独画像なら `tile` を省略します。
 - `featured` は任意です。設定する場合は `productId` で商品を参照し、特集用の `image` と `alt` を指定します。
-- ローカルの画像ファイルは `public/` 以下に置き、JSON に `images/...` のような相対パスを指定します。HTTPS の画像 URL も使用できます。
+- 画像ファイルは `public/` 以下に置き、JSON に `images/...` のような相対パスを指定します。サービスから外部ネットワークへアクセスしない方針のため、外部の画像 URL は指定しません。
 
 商品と価格はサンプルです。写真は ImageGen で作成しました。スタイルは `src/styles.css` で管理します。
+
+## 開発ドキュメント
+
+[docs/README.md](docs/README.md) に、アーキテクチャ、画面仕様、カタログの編集方法、ブラウザーへの保存、動作・見栄えの確認とデプロイの手順をまとめています。
 
 ## GitHub Pages
 
